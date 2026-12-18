@@ -1,0 +1,3540 @@
+[
+  {
+    "provider": "Azure",
+    "projectId": "PRJ001",
+    "resourceId": "vm-az-prj001-01",
+    "resourceName": "ecommerce-prod-api-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-10-01T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 48.3,
+        "peak": 53.7,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 9.9,
+        "total": 16,
+        "utilization": 61.9,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 73.4,
+        "total": 128,
+        "utilization": 57.4,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ004",
+    "resourceId": "vm-az-prj004-01",
+    "resourceName": "support-api-prod-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-10-01T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 44.5,
+        "peak": 57.3,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 9.43,
+        "total": 16,
+        "utilization": 58.9,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 72.7,
+        "total": 128,
+        "utilization": 56.8,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ001",
+    "resourceId": "vm-az-prj001-01",
+    "resourceName": "ecommerce-prod-api-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-10-02T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 41.4,
+        "peak": 58.6,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 10.19,
+        "total": 16,
+        "utilization": 63.7,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 72.3,
+        "total": 128,
+        "utilization": 56.5,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ004",
+    "resourceId": "vm-az-prj004-01",
+    "resourceName": "support-api-prod-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-10-02T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 47.9,
+        "peak": 57.0,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 10.89,
+        "total": 16,
+        "utilization": 68.1,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 73.4,
+        "total": 128,
+        "utilization": 57.3,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ001",
+    "resourceId": "vm-az-prj001-01",
+    "resourceName": "ecommerce-prod-api-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-10-03T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 38.0,
+        "peak": 49.8,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 10.57,
+        "total": 16,
+        "utilization": 66.1,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 80.2,
+        "total": 128,
+        "utilization": 62.6,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ004",
+    "resourceId": "vm-az-prj004-01",
+    "resourceName": "support-api-prod-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-10-03T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 60.5,
+        "peak": 73.9,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 10.87,
+        "total": 16,
+        "utilization": 67.9,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 67.9,
+        "total": 128,
+        "utilization": 53.0,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ001",
+    "resourceId": "vm-az-prj001-01",
+    "resourceName": "ecommerce-prod-api-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-10-04T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 50.6,
+        "peak": 62.7,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 10.26,
+        "total": 16,
+        "utilization": 64.1,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 75.2,
+        "total": 128,
+        "utilization": 58.8,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ004",
+    "resourceId": "vm-az-prj004-01",
+    "resourceName": "support-api-prod-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-10-04T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 51.0,
+        "peak": 64.2,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 9.93,
+        "total": 16,
+        "utilization": 62.1,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 66.0,
+        "total": 128,
+        "utilization": 51.5,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ001",
+    "resourceId": "vm-az-prj001-01",
+    "resourceName": "ecommerce-prod-api-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-10-05T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 55.3,
+        "peak": 64.7,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 10.3,
+        "total": 16,
+        "utilization": 64.4,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 74.9,
+        "total": 128,
+        "utilization": 58.5,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ004",
+    "resourceId": "vm-az-prj004-01",
+    "resourceName": "support-api-prod-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-10-05T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 62.1,
+        "peak": 69.9,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 9.93,
+        "total": 16,
+        "utilization": 62.1,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 70.6,
+        "total": 128,
+        "utilization": 55.2,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ001",
+    "resourceId": "vm-az-prj001-01",
+    "resourceName": "ecommerce-prod-api-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-10-06T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 48.7,
+        "peak": 66.2,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 11.59,
+        "total": 16,
+        "utilization": 72.4,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 72.8,
+        "total": 128,
+        "utilization": 56.8,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ004",
+    "resourceId": "vm-az-prj004-01",
+    "resourceName": "support-api-prod-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-10-06T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 53.5,
+        "peak": 62.4,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 10.38,
+        "total": 16,
+        "utilization": 64.9,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 72.9,
+        "total": 128,
+        "utilization": 57.0,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ001",
+    "resourceId": "vm-az-prj001-01",
+    "resourceName": "ecommerce-prod-api-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-10-07T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 54.6,
+        "peak": 71.9,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 10.78,
+        "total": 16,
+        "utilization": 67.4,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 78.3,
+        "total": 128,
+        "utilization": 61.2,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ004",
+    "resourceId": "vm-az-prj004-01",
+    "resourceName": "support-api-prod-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-10-07T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 50.6,
+        "peak": 59.0,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 11.06,
+        "total": 16,
+        "utilization": 69.1,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 72.9,
+        "total": 128,
+        "utilization": 57.0,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ001",
+    "resourceId": "vm-az-prj001-01",
+    "resourceName": "ecommerce-prod-api-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-10-08T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 54.8,
+        "peak": 67.8,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 11.79,
+        "total": 16,
+        "utilization": 73.7,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 76.0,
+        "total": 128,
+        "utilization": 59.4,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ004",
+    "resourceId": "vm-az-prj004-01",
+    "resourceName": "support-api-prod-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-10-08T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 65.2,
+        "peak": 80.8,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 11.27,
+        "total": 16,
+        "utilization": 70.4,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 69.0,
+        "total": 128,
+        "utilization": 53.9,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ001",
+    "resourceId": "vm-az-prj001-01",
+    "resourceName": "ecommerce-prod-api-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-10-09T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 44.5,
+        "peak": 53.6,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 11.13,
+        "total": 16,
+        "utilization": 69.6,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 79.6,
+        "total": 128,
+        "utilization": 62.2,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ004",
+    "resourceId": "vm-az-prj004-01",
+    "resourceName": "support-api-prod-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-10-09T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 56.8,
+        "peak": 65.7,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 11.31,
+        "total": 16,
+        "utilization": 70.7,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 74.4,
+        "total": 128,
+        "utilization": 58.1,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ001",
+    "resourceId": "vm-az-prj001-01",
+    "resourceName": "ecommerce-prod-api-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-10-10T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 50.5,
+        "peak": 57.8,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 11.92,
+        "total": 16,
+        "utilization": 74.5,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 80.5,
+        "total": 128,
+        "utilization": 62.9,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ004",
+    "resourceId": "vm-az-prj004-01",
+    "resourceName": "support-api-prod-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-10-10T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 55.1,
+        "peak": 63.3,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 11.12,
+        "total": 16,
+        "utilization": 69.5,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 72.3,
+        "total": 128,
+        "utilization": 56.5,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ001",
+    "resourceId": "vm-az-prj001-01",
+    "resourceName": "ecommerce-prod-api-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-10-11T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 54.5,
+        "peak": 66.6,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 11.33,
+        "total": 16,
+        "utilization": 70.8,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 81.1,
+        "total": 128,
+        "utilization": 63.3,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ004",
+    "resourceId": "vm-az-prj004-01",
+    "resourceName": "support-api-prod-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-10-11T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 55.7,
+        "peak": 61.5,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 11.15,
+        "total": 16,
+        "utilization": 69.7,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 74.7,
+        "total": 128,
+        "utilization": 58.3,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ001",
+    "resourceId": "vm-az-prj001-01",
+    "resourceName": "ecommerce-prod-api-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-10-12T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 46.2,
+        "peak": 51.6,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 10.9,
+        "total": 16,
+        "utilization": 68.1,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 77.2,
+        "total": 128,
+        "utilization": 60.3,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ004",
+    "resourceId": "vm-az-prj004-01",
+    "resourceName": "support-api-prod-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-10-12T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 55.1,
+        "peak": 65.0,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 10.59,
+        "total": 16,
+        "utilization": 66.2,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 75.4,
+        "total": 128,
+        "utilization": 58.9,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ001",
+    "resourceId": "vm-az-prj001-01",
+    "resourceName": "ecommerce-prod-api-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-10-13T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 53.4,
+        "peak": 66.3,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 11.79,
+        "total": 16,
+        "utilization": 73.7,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 74.6,
+        "total": 128,
+        "utilization": 58.3,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ004",
+    "resourceId": "vm-az-prj004-01",
+    "resourceName": "support-api-prod-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-10-13T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 64.8,
+        "peak": 82.6,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 11.04,
+        "total": 16,
+        "utilization": 69.0,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 69.0,
+        "total": 128,
+        "utilization": 53.9,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ001",
+    "resourceId": "vm-az-prj001-01",
+    "resourceName": "ecommerce-prod-api-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-10-14T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 48.4,
+        "peak": 64.5,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 11.73,
+        "total": 16,
+        "utilization": 73.3,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 75.7,
+        "total": 128,
+        "utilization": 59.1,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ004",
+    "resourceId": "vm-az-prj004-01",
+    "resourceName": "support-api-prod-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-10-14T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 50.6,
+        "peak": 65.0,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 11.6,
+        "total": 16,
+        "utilization": 72.5,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 68.7,
+        "total": 128,
+        "utilization": 53.7,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ001",
+    "resourceId": "vm-az-prj001-01",
+    "resourceName": "ecommerce-prod-api-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-10-15T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 43.6,
+        "peak": 58.5,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 10.74,
+        "total": 16,
+        "utilization": 67.1,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 78.4,
+        "total": 128,
+        "utilization": 61.3,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ004",
+    "resourceId": "vm-az-prj004-01",
+    "resourceName": "support-api-prod-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-10-15T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 60.7,
+        "peak": 72.0,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 10.27,
+        "total": 16,
+        "utilization": 64.2,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 76.7,
+        "total": 128,
+        "utilization": 59.9,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ001",
+    "resourceId": "vm-az-prj001-01",
+    "resourceName": "ecommerce-prod-api-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-10-16T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 52.0,
+        "peak": 62.9,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 10.88,
+        "total": 16,
+        "utilization": 68.0,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 78.3,
+        "total": 128,
+        "utilization": 61.2,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ004",
+    "resourceId": "vm-az-prj004-01",
+    "resourceName": "support-api-prod-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-10-16T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 57.9,
+        "peak": 72.1,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 10.51,
+        "total": 16,
+        "utilization": 65.7,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 70.2,
+        "total": 128,
+        "utilization": 54.8,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ001",
+    "resourceId": "vm-az-prj001-01",
+    "resourceName": "ecommerce-prod-api-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-10-17T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 49.1,
+        "peak": 60.6,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 11.61,
+        "total": 16,
+        "utilization": 72.6,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 82.5,
+        "total": 128,
+        "utilization": 64.5,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ004",
+    "resourceId": "vm-az-prj004-01",
+    "resourceName": "support-api-prod-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-10-17T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 54.6,
+        "peak": 62.0,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 11.05,
+        "total": 16,
+        "utilization": 69.1,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 77.1,
+        "total": 128,
+        "utilization": 60.3,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ001",
+    "resourceId": "vm-az-prj001-01",
+    "resourceName": "ecommerce-prod-api-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-10-18T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 52.5,
+        "peak": 62.9,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 11.49,
+        "total": 16,
+        "utilization": 71.8,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 78.3,
+        "total": 128,
+        "utilization": 61.2,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ004",
+    "resourceId": "vm-az-prj004-01",
+    "resourceName": "support-api-prod-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-10-18T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 54.6,
+        "peak": 71.4,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 10.11,
+        "total": 16,
+        "utilization": 63.2,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 77.8,
+        "total": 128,
+        "utilization": 60.8,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ001",
+    "resourceId": "vm-az-prj001-01",
+    "resourceName": "ecommerce-prod-api-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-10-19T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 43.4,
+        "peak": 52.3,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 11.7,
+        "total": 16,
+        "utilization": 73.1,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 75.5,
+        "total": 128,
+        "utilization": 59.0,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ004",
+    "resourceId": "vm-az-prj004-01",
+    "resourceName": "support-api-prod-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-10-19T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 56.2,
+        "peak": 66.2,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 11.03,
+        "total": 16,
+        "utilization": 68.9,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 75.8,
+        "total": 128,
+        "utilization": 59.2,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ001",
+    "resourceId": "vm-az-prj001-01",
+    "resourceName": "ecommerce-prod-api-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-10-20T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 44.2,
+        "peak": 60.3,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 11.68,
+        "total": 16,
+        "utilization": 73.0,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 81.1,
+        "total": 128,
+        "utilization": 63.4,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ004",
+    "resourceId": "vm-az-prj004-01",
+    "resourceName": "support-api-prod-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-10-20T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 53.9,
+        "peak": 69.2,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 11.28,
+        "total": 16,
+        "utilization": 70.5,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 67.8,
+        "total": 128,
+        "utilization": 52.9,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ001",
+    "resourceId": "vm-az-prj001-01",
+    "resourceName": "ecommerce-prod-api-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-10-21T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 34.8,
+        "peak": 47.5,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 10.95,
+        "total": 16,
+        "utilization": 68.4,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 75.7,
+        "total": 128,
+        "utilization": 59.2,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ004",
+    "resourceId": "vm-az-prj004-01",
+    "resourceName": "support-api-prod-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-10-21T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 52.3,
+        "peak": 65.1,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 10.95,
+        "total": 16,
+        "utilization": 68.4,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 67.6,
+        "total": 128,
+        "utilization": 52.8,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ001",
+    "resourceId": "vm-az-prj001-01",
+    "resourceName": "ecommerce-prod-api-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-10-22T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 35.6,
+        "peak": 42.3,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 11.35,
+        "total": 16,
+        "utilization": 70.9,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 73.7,
+        "total": 128,
+        "utilization": 57.6,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ004",
+    "resourceId": "vm-az-prj004-01",
+    "resourceName": "support-api-prod-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-10-22T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 51.4,
+        "peak": 66.9,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 11.24,
+        "total": 16,
+        "utilization": 70.2,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 76.7,
+        "total": 128,
+        "utilization": 59.9,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ001",
+    "resourceId": "vm-az-prj001-01",
+    "resourceName": "ecommerce-prod-api-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-10-23T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 34.3,
+        "peak": 51.6,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 10.72,
+        "total": 16,
+        "utilization": 67.0,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 73.0,
+        "total": 128,
+        "utilization": 57.0,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ004",
+    "resourceId": "vm-az-prj004-01",
+    "resourceName": "support-api-prod-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-10-23T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 53.7,
+        "peak": 64.5,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 9.64,
+        "total": 16,
+        "utilization": 60.2,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 70.3,
+        "total": 128,
+        "utilization": 54.9,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ001",
+    "resourceId": "vm-az-prj001-01",
+    "resourceName": "ecommerce-prod-api-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-10-24T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 29.4,
+        "peak": 37.2,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 11.2,
+        "total": 16,
+        "utilization": 70.0,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 73.4,
+        "total": 128,
+        "utilization": 57.3,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ004",
+    "resourceId": "vm-az-prj004-01",
+    "resourceName": "support-api-prod-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-10-24T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 40.0,
+        "peak": 51.9,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 9.57,
+        "total": 16,
+        "utilization": 59.8,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 73.7,
+        "total": 128,
+        "utilization": 57.6,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ001",
+    "resourceId": "vm-az-prj001-01",
+    "resourceName": "ecommerce-prod-api-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-10-25T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 28.5,
+        "peak": 37.1,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 10.85,
+        "total": 16,
+        "utilization": 67.8,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 71.5,
+        "total": 128,
+        "utilization": 55.9,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ004",
+    "resourceId": "vm-az-prj004-01",
+    "resourceName": "support-api-prod-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-10-25T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 41.6,
+        "peak": 47.8,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 10.12,
+        "total": 16,
+        "utilization": 63.2,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 70.0,
+        "total": 128,
+        "utilization": 54.7,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ001",
+    "resourceId": "vm-az-prj001-01",
+    "resourceName": "ecommerce-prod-api-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-10-26T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 37.8,
+        "peak": 47.4,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 11.32,
+        "total": 16,
+        "utilization": 70.8,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 76.6,
+        "total": 128,
+        "utilization": 59.9,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ004",
+    "resourceId": "vm-az-prj004-01",
+    "resourceName": "support-api-prod-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-10-26T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 50.2,
+        "peak": 57.5,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 10.62,
+        "total": 16,
+        "utilization": 66.4,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 68.1,
+        "total": 128,
+        "utilization": 53.2,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ001",
+    "resourceId": "vm-az-prj001-01",
+    "resourceName": "ecommerce-prod-api-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-10-27T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 28.2,
+        "peak": 36.7,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 10.66,
+        "total": 16,
+        "utilization": 66.6,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 77.0,
+        "total": 128,
+        "utilization": 60.1,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ004",
+    "resourceId": "vm-az-prj004-01",
+    "resourceName": "support-api-prod-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-10-27T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 38.0,
+        "peak": 47.3,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 9.41,
+        "total": 16,
+        "utilization": 58.8,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 67.6,
+        "total": 128,
+        "utilization": 52.8,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ001",
+    "resourceId": "vm-az-prj001-01",
+    "resourceName": "ecommerce-prod-api-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-10-28T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 30.4,
+        "peak": 46.2,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 10.86,
+        "total": 16,
+        "utilization": 67.9,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 76.0,
+        "total": 128,
+        "utilization": 59.4,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ004",
+    "resourceId": "vm-az-prj004-01",
+    "resourceName": "support-api-prod-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-10-28T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 45.8,
+        "peak": 53.9,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 10.41,
+        "total": 16,
+        "utilization": 65.1,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 72.9,
+        "total": 128,
+        "utilization": 56.9,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ001",
+    "resourceId": "vm-az-prj001-01",
+    "resourceName": "ecommerce-prod-api-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-10-29T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 29.9,
+        "peak": 41.4,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 9.92,
+        "total": 16,
+        "utilization": 62.0,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 69.8,
+        "total": 128,
+        "utilization": 54.5,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ004",
+    "resourceId": "vm-az-prj004-01",
+    "resourceName": "support-api-prod-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-10-29T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 39.2,
+        "peak": 45.0,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 9.76,
+        "total": 16,
+        "utilization": 61.0,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 65.7,
+        "total": 128,
+        "utilization": 51.3,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ001",
+    "resourceId": "vm-az-prj001-01",
+    "resourceName": "ecommerce-prod-api-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-10-30T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 35.9,
+        "peak": 49.5,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 9.84,
+        "total": 16,
+        "utilization": 61.5,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 76.2,
+        "total": 128,
+        "utilization": 59.5,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ004",
+    "resourceId": "vm-az-prj004-01",
+    "resourceName": "support-api-prod-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-10-30T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 47.3,
+        "peak": 59.2,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 10.09,
+        "total": 16,
+        "utilization": 63.1,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 70.7,
+        "total": 128,
+        "utilization": 55.2,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ001",
+    "resourceId": "vm-az-prj001-01",
+    "resourceName": "ecommerce-prod-api-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-10-31T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 31.4,
+        "peak": 46.4,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 9.56,
+        "total": 16,
+        "utilization": 59.8,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 76.9,
+        "total": 128,
+        "utilization": 60.1,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ004",
+    "resourceId": "vm-az-prj004-01",
+    "resourceName": "support-api-prod-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-10-31T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 49.5,
+        "peak": 58.2,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 10.4,
+        "total": 16,
+        "utilization": 65.0,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 68.0,
+        "total": 128,
+        "utilization": 53.1,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ001",
+    "resourceId": "vm-az-prj001-01",
+    "resourceName": "ecommerce-prod-api-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-11-01T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 29.5,
+        "peak": 34.8,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 9.95,
+        "total": 16,
+        "utilization": 62.2,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 71.6,
+        "total": 128,
+        "utilization": 55.9,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ004",
+    "resourceId": "vm-az-prj004-01",
+    "resourceName": "support-api-prod-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-11-01T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 42.1,
+        "peak": 50.4,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 8.75,
+        "total": 16,
+        "utilization": 54.7,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 63.7,
+        "total": 128,
+        "utilization": 49.7,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ001",
+    "resourceId": "vm-az-prj001-01",
+    "resourceName": "ecommerce-prod-api-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-11-02T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 30.5,
+        "peak": 36.6,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 9.82,
+        "total": 16,
+        "utilization": 61.4,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 74.4,
+        "total": 128,
+        "utilization": 58.1,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ004",
+    "resourceId": "vm-az-prj004-01",
+    "resourceName": "support-api-prod-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-11-02T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 48.0,
+        "peak": 53.6,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 9.85,
+        "total": 16,
+        "utilization": 61.6,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 65.9,
+        "total": 128,
+        "utilization": 51.5,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ001",
+    "resourceId": "vm-az-prj001-01",
+    "resourceName": "ecommerce-prod-api-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-11-03T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 39.7,
+        "peak": 54.9,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 9.4,
+        "total": 16,
+        "utilization": 58.8,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 70.9,
+        "total": 128,
+        "utilization": 55.4,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ004",
+    "resourceId": "vm-az-prj004-01",
+    "resourceName": "support-api-prod-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-11-03T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 46.3,
+        "peak": 55.5,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 9.93,
+        "total": 16,
+        "utilization": 62.1,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 67.7,
+        "total": 128,
+        "utilization": 52.9,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ001",
+    "resourceId": "vm-az-prj001-01",
+    "resourceName": "ecommerce-prod-api-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-11-04T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 31.1,
+        "peak": 36.5,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 10.02,
+        "total": 16,
+        "utilization": 62.6,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 74.8,
+        "total": 128,
+        "utilization": 58.5,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ004",
+    "resourceId": "vm-az-prj004-01",
+    "resourceName": "support-api-prod-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-11-04T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 49.6,
+        "peak": 61.9,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 9.36,
+        "total": 16,
+        "utilization": 58.5,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 65.7,
+        "total": 128,
+        "utilization": 51.3,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ001",
+    "resourceId": "vm-az-prj001-01",
+    "resourceName": "ecommerce-prod-api-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-11-05T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 43.7,
+        "peak": 57.0,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 10.14,
+        "total": 16,
+        "utilization": 63.4,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 76.0,
+        "total": 128,
+        "utilization": 59.4,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ004",
+    "resourceId": "vm-az-prj004-01",
+    "resourceName": "support-api-prod-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-11-05T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 47.5,
+        "peak": 53.5,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 9.76,
+        "total": 16,
+        "utilization": 61.0,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 69.8,
+        "total": 128,
+        "utilization": 54.5,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ001",
+    "resourceId": "vm-az-prj001-01",
+    "resourceName": "ecommerce-prod-api-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-11-06T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 45.8,
+        "peak": 59.1,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 10.33,
+        "total": 16,
+        "utilization": 64.6,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 68.8,
+        "total": 128,
+        "utilization": 53.7,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ004",
+    "resourceId": "vm-az-prj004-01",
+    "resourceName": "support-api-prod-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-11-06T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 50.7,
+        "peak": 65.7,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 9.42,
+        "total": 16,
+        "utilization": 58.9,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 67.8,
+        "total": 128,
+        "utilization": 52.9,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ001",
+    "resourceId": "vm-az-prj001-01",
+    "resourceName": "ecommerce-prod-api-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-11-07T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 48.6,
+        "peak": 60.9,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 9.17,
+        "total": 16,
+        "utilization": 57.3,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 69.7,
+        "total": 128,
+        "utilization": 54.5,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ004",
+    "resourceId": "vm-az-prj004-01",
+    "resourceName": "support-api-prod-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-11-07T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 50.2,
+        "peak": 55.5,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 9.28,
+        "total": 16,
+        "utilization": 58.0,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 64.0,
+        "total": 128,
+        "utilization": 50.0,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ001",
+    "resourceId": "vm-az-prj001-01",
+    "resourceName": "ecommerce-prod-api-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-11-08T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 43.3,
+        "peak": 58.2,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 9.08,
+        "total": 16,
+        "utilization": 56.8,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 70.9,
+        "total": 128,
+        "utilization": 55.4,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ004",
+    "resourceId": "vm-az-prj004-01",
+    "resourceName": "support-api-prod-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-11-08T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 51.0,
+        "peak": 62.7,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 9.21,
+        "total": 16,
+        "utilization": 57.6,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 66.8,
+        "total": 128,
+        "utilization": 52.2,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ001",
+    "resourceId": "vm-az-prj001-01",
+    "resourceName": "ecommerce-prod-api-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-11-09T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 43.5,
+        "peak": 58.6,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 10.52,
+        "total": 16,
+        "utilization": 65.8,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 73.6,
+        "total": 128,
+        "utilization": 57.5,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ004",
+    "resourceId": "vm-az-prj004-01",
+    "resourceName": "support-api-prod-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-11-09T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 51.5,
+        "peak": 67.8,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 9.73,
+        "total": 16,
+        "utilization": 60.8,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 69.9,
+        "total": 128,
+        "utilization": 54.6,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ001",
+    "resourceId": "vm-az-prj001-01",
+    "resourceName": "ecommerce-prod-api-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-11-10T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 41.0,
+        "peak": 49.7,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 10.55,
+        "total": 16,
+        "utilization": 65.9,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 68.5,
+        "total": 128,
+        "utilization": 53.5,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ004",
+    "resourceId": "vm-az-prj004-01",
+    "resourceName": "support-api-prod-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-11-10T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 57.8,
+        "peak": 66.1,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 9.07,
+        "total": 16,
+        "utilization": 56.7,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 64.8,
+        "total": 128,
+        "utilization": 50.6,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ001",
+    "resourceId": "vm-az-prj001-01",
+    "resourceName": "ecommerce-prod-api-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-11-11T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 45.2,
+        "peak": 56.4,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 10.52,
+        "total": 16,
+        "utilization": 65.8,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 74.3,
+        "total": 128,
+        "utilization": 58.1,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ004",
+    "resourceId": "vm-az-prj004-01",
+    "resourceName": "support-api-prod-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-11-11T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 54.1,
+        "peak": 71.6,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 9.34,
+        "total": 16,
+        "utilization": 58.4,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 69.8,
+        "total": 128,
+        "utilization": 54.5,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ001",
+    "resourceId": "vm-az-prj001-01",
+    "resourceName": "ecommerce-prod-api-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-11-12T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 52.6,
+        "peak": 59.8,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 9.98,
+        "total": 16,
+        "utilization": 62.4,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 73.0,
+        "total": 128,
+        "utilization": 57.1,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ004",
+    "resourceId": "vm-az-prj004-01",
+    "resourceName": "support-api-prod-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-11-12T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 49.1,
+        "peak": 54.9,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 9.64,
+        "total": 16,
+        "utilization": 60.2,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 67.3,
+        "total": 128,
+        "utilization": 52.5,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ001",
+    "resourceId": "vm-az-prj001-01",
+    "resourceName": "ecommerce-prod-api-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-11-13T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 51.6,
+        "peak": 66.4,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 9.48,
+        "total": 16,
+        "utilization": 59.2,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 67.8,
+        "total": 128,
+        "utilization": 53.0,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ004",
+    "resourceId": "vm-az-prj004-01",
+    "resourceName": "support-api-prod-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-11-13T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 51.4,
+        "peak": 62.3,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 9.47,
+        "total": 16,
+        "utilization": 59.2,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 68.4,
+        "total": 128,
+        "utilization": 53.5,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ001",
+    "resourceId": "vm-az-prj001-01",
+    "resourceName": "ecommerce-prod-api-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-11-14T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 54.1,
+        "peak": 64.5,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 10.76,
+        "total": 16,
+        "utilization": 67.2,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 72.0,
+        "total": 128,
+        "utilization": 56.2,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ004",
+    "resourceId": "vm-az-prj004-01",
+    "resourceName": "support-api-prod-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-11-14T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 51.2,
+        "peak": 63.2,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 9.19,
+        "total": 16,
+        "utilization": 57.4,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 67.1,
+        "total": 128,
+        "utilization": 52.4,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ001",
+    "resourceId": "vm-az-prj001-01",
+    "resourceName": "ecommerce-prod-api-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-11-15T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 48.9,
+        "peak": 65.1,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 9.65,
+        "total": 16,
+        "utilization": 60.3,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 67.7,
+        "total": 128,
+        "utilization": 52.9,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ004",
+    "resourceId": "vm-az-prj004-01",
+    "resourceName": "support-api-prod-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-11-15T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 65.5,
+        "peak": 76.1,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 10.25,
+        "total": 16,
+        "utilization": 64.1,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 66.7,
+        "total": 128,
+        "utilization": 52.1,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ001",
+    "resourceId": "vm-az-prj001-01",
+    "resourceName": "ecommerce-prod-api-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-11-16T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 46.7,
+        "peak": 63.7,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 9.68,
+        "total": 16,
+        "utilization": 60.5,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 72.2,
+        "total": 128,
+        "utilization": 56.4,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ004",
+    "resourceId": "vm-az-prj004-01",
+    "resourceName": "support-api-prod-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-11-16T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 52.1,
+        "peak": 58.6,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 10.37,
+        "total": 16,
+        "utilization": 64.8,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 70.3,
+        "total": 128,
+        "utilization": 54.9,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ001",
+    "resourceId": "vm-az-prj001-01",
+    "resourceName": "ecommerce-prod-api-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-11-17T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 49.6,
+        "peak": 56.5,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 10.34,
+        "total": 16,
+        "utilization": 64.6,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 68.0,
+        "total": 128,
+        "utilization": 53.2,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ004",
+    "resourceId": "vm-az-prj004-01",
+    "resourceName": "support-api-prod-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-11-17T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 54.7,
+        "peak": 69.1,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 10.23,
+        "total": 16,
+        "utilization": 63.9,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 62.4,
+        "total": 128,
+        "utilization": 48.7,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ001",
+    "resourceId": "vm-az-prj001-01",
+    "resourceName": "ecommerce-prod-api-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-11-18T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 50.6,
+        "peak": 62.8,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 10.32,
+        "total": 16,
+        "utilization": 64.5,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 66.1,
+        "total": 128,
+        "utilization": 51.6,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ004",
+    "resourceId": "vm-az-prj004-01",
+    "resourceName": "support-api-prod-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-11-18T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 58.3,
+        "peak": 70.6,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 9.65,
+        "total": 16,
+        "utilization": 60.3,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 65.0,
+        "total": 128,
+        "utilization": 50.8,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ001",
+    "resourceId": "vm-az-prj001-01",
+    "resourceName": "ecommerce-prod-api-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-11-19T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 43.2,
+        "peak": 59.8,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 9.97,
+        "total": 16,
+        "utilization": 62.3,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 75.2,
+        "total": 128,
+        "utilization": 58.7,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ004",
+    "resourceId": "vm-az-prj004-01",
+    "resourceName": "support-api-prod-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-11-19T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 55.4,
+        "peak": 72.1,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 10.49,
+        "total": 16,
+        "utilization": 65.6,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 65.1,
+        "total": 128,
+        "utilization": 50.9,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ001",
+    "resourceId": "vm-az-prj001-01",
+    "resourceName": "ecommerce-prod-api-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-11-20T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 57.0,
+        "peak": 70.6,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 10.42,
+        "total": 16,
+        "utilization": 65.1,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 73.5,
+        "total": 128,
+        "utilization": 57.4,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ004",
+    "resourceId": "vm-az-prj004-01",
+    "resourceName": "support-api-prod-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-11-20T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 54.0,
+        "peak": 64.3,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 9.97,
+        "total": 16,
+        "utilization": 62.3,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 67.1,
+        "total": 128,
+        "utilization": 52.4,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ001",
+    "resourceId": "vm-az-prj001-01",
+    "resourceName": "ecommerce-prod-api-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-11-21T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 47.9,
+        "peak": 56.2,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 10.61,
+        "total": 16,
+        "utilization": 66.3,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 67.7,
+        "total": 128,
+        "utilization": 52.9,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ004",
+    "resourceId": "vm-az-prj004-01",
+    "resourceName": "support-api-prod-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-11-21T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 55.3,
+        "peak": 64.4,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 10.87,
+        "total": 16,
+        "utilization": 67.9,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 63.8,
+        "total": 128,
+        "utilization": 49.9,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ001",
+    "resourceId": "vm-az-prj001-01",
+    "resourceName": "ecommerce-prod-api-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-11-22T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 44.8,
+        "peak": 60.2,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 11.04,
+        "total": 16,
+        "utilization": 69.0,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 75.6,
+        "total": 128,
+        "utilization": 59.1,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ004",
+    "resourceId": "vm-az-prj004-01",
+    "resourceName": "support-api-prod-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-11-22T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 54.9,
+        "peak": 68.2,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 10.88,
+        "total": 16,
+        "utilization": 68.0,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 67.6,
+        "total": 128,
+        "utilization": 52.8,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ001",
+    "resourceId": "vm-az-prj001-01",
+    "resourceName": "ecommerce-prod-api-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-11-23T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 51.4,
+        "peak": 60.9,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 10.97,
+        "total": 16,
+        "utilization": 68.6,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 72.8,
+        "total": 128,
+        "utilization": 56.9,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ004",
+    "resourceId": "vm-az-prj004-01",
+    "resourceName": "support-api-prod-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-11-23T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 61.0,
+        "peak": 74.4,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 9.73,
+        "total": 16,
+        "utilization": 60.8,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 71.2,
+        "total": 128,
+        "utilization": 55.6,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ001",
+    "resourceId": "vm-az-prj001-01",
+    "resourceName": "ecommerce-prod-api-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-11-24T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 49.7,
+        "peak": 56.1,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 11.41,
+        "total": 16,
+        "utilization": 71.3,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 68.7,
+        "total": 128,
+        "utilization": 53.7,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ004",
+    "resourceId": "vm-az-prj004-01",
+    "resourceName": "support-api-prod-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-11-24T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 51.5,
+        "peak": 58.2,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 10.62,
+        "total": 16,
+        "utilization": 66.4,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 63.8,
+        "total": 128,
+        "utilization": 49.8,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ001",
+    "resourceId": "vm-az-prj001-01",
+    "resourceName": "ecommerce-prod-api-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-11-25T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 36.5,
+        "peak": 54.0,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 10.42,
+        "total": 16,
+        "utilization": 65.1,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 76.8,
+        "total": 128,
+        "utilization": 60.0,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ004",
+    "resourceId": "vm-az-prj004-01",
+    "resourceName": "support-api-prod-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-11-25T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 54.1,
+        "peak": 69.2,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 9.91,
+        "total": 16,
+        "utilization": 61.9,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 64.5,
+        "total": 128,
+        "utilization": 50.4,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ001",
+    "resourceId": "vm-az-prj001-01",
+    "resourceName": "ecommerce-prod-api-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-11-26T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 44.2,
+        "peak": 57.5,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 10.85,
+        "total": 16,
+        "utilization": 67.8,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 76.2,
+        "total": 128,
+        "utilization": 59.5,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ004",
+    "resourceId": "vm-az-prj004-01",
+    "resourceName": "support-api-prod-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-11-26T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 59.2,
+        "peak": 77.1,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 11.06,
+        "total": 16,
+        "utilization": 69.1,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 73.2,
+        "total": 128,
+        "utilization": 57.2,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ001",
+    "resourceId": "vm-az-prj001-01",
+    "resourceName": "ecommerce-prod-api-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-11-27T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 48.5,
+        "peak": 63.6,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 10.88,
+        "total": 16,
+        "utilization": 68.0,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 69.3,
+        "total": 128,
+        "utilization": 54.2,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ004",
+    "resourceId": "vm-az-prj004-01",
+    "resourceName": "support-api-prod-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-11-27T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 47.8,
+        "peak": 54.1,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 10.97,
+        "total": 16,
+        "utilization": 68.6,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 64.7,
+        "total": 128,
+        "utilization": 50.5,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ001",
+    "resourceId": "vm-az-prj001-01",
+    "resourceName": "ecommerce-prod-api-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-11-28T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 36.7,
+        "peak": 50.3,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 11.54,
+        "total": 16,
+        "utilization": 72.1,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 72.1,
+        "total": 128,
+        "utilization": 56.4,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ004",
+    "resourceId": "vm-az-prj004-01",
+    "resourceName": "support-api-prod-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-11-28T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 45.9,
+        "peak": 60.9,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 11.35,
+        "total": 16,
+        "utilization": 70.9,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 66.0,
+        "total": 128,
+        "utilization": 51.6,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ001",
+    "resourceId": "vm-az-prj001-01",
+    "resourceName": "ecommerce-prod-api-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-11-29T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 35.5,
+        "peak": 41.6,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 10.69,
+        "total": 16,
+        "utilization": 66.8,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 73.0,
+        "total": 128,
+        "utilization": 57.0,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ004",
+    "resourceId": "vm-az-prj004-01",
+    "resourceName": "support-api-prod-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-11-29T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 41.2,
+        "peak": 53.1,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 10.79,
+        "total": 16,
+        "utilization": 67.4,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 71.1,
+        "total": 128,
+        "utilization": 55.6,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ001",
+    "resourceId": "vm-az-prj001-01",
+    "resourceName": "ecommerce-prod-api-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-11-30T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 35.8,
+        "peak": 47.7,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 11.63,
+        "total": 16,
+        "utilization": 72.7,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 71.4,
+        "total": 128,
+        "utilization": 55.8,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "Azure",
+    "projectId": "PRJ004",
+    "resourceId": "vm-az-prj004-01",
+    "resourceName": "support-api-prod-01",
+    "resourceType": "Virtual Machine",
+    "region": "centralindia",
+    "timestamp": "2026-11-30T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 39.5,
+        "peak": 52.4,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 10.73,
+        "total": 16,
+        "utilization": 67.1,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 70.1,
+        "total": 128,
+        "utilization": 54.7,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  }
+]

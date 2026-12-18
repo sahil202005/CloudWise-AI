@@ -1,0 +1,226 @@
+[
+  {
+    "budgetId": "BUD-PRJ001-AWS-202610",
+    "projectId": "PRJ001",
+    "provider": "AWS",
+    "budgetPeriod": "monthly",
+    "month": "2026-10",
+    "budgetAmount": 2200,
+    "currency": "USD",
+    "alertThresholds": {
+      "warning": 75,
+      "critical": 90,
+      "exceeded": 100
+    }
+  },
+  {
+    "budgetId": "BUD-PRJ001-Azure-202610",
+    "projectId": "PRJ001",
+    "provider": "Azure",
+    "budgetPeriod": "monthly",
+    "month": "2026-10",
+    "budgetAmount": 1800,
+    "currency": "USD",
+    "alertThresholds": {
+      "warning": 75,
+      "critical": 90,
+      "exceeded": 100
+    }
+  },
+  {
+    "budgetId": "BUD-PRJ002-AWS-202610",
+    "projectId": "PRJ002",
+    "provider": "AWS",
+    "budgetPeriod": "monthly",
+    "month": "2026-10",
+    "budgetAmount": 800,
+    "currency": "USD",
+    "alertThresholds": {
+      "warning": 75,
+      "critical": 90,
+      "exceeded": 100
+    }
+  },
+  {
+    "budgetId": "BUD-PRJ002-GCP-202610",
+    "projectId": "PRJ002",
+    "provider": "GCP",
+    "budgetPeriod": "monthly",
+    "month": "2026-10",
+    "budgetAmount": 750,
+    "currency": "USD",
+    "alertThresholds": {
+      "warning": 75,
+      "critical": 90,
+      "exceeded": 100
+    }
+  },
+  {
+    "budgetId": "BUD-PRJ003-GCP-202610",
+    "projectId": "PRJ003",
+    "provider": "GCP",
+    "budgetPeriod": "monthly",
+    "month": "2026-10",
+    "budgetAmount": 2600,
+    "currency": "USD",
+    "alertThresholds": {
+      "warning": 75,
+      "critical": 90,
+      "exceeded": 100
+    }
+  },
+  {
+    "budgetId": "BUD-PRJ004-Azure-202610",
+    "projectId": "PRJ004",
+    "provider": "Azure",
+    "budgetPeriod": "monthly",
+    "month": "2026-10",
+    "budgetAmount": 1600,
+    "currency": "USD",
+    "alertThresholds": {
+      "warning": 75,
+      "critical": 90,
+      "exceeded": 100
+    }
+  },
+  {
+    "budgetId": "BUD-PRJ005-AWS-202610",
+    "projectId": "PRJ005",
+    "provider": "AWS",
+    "budgetPeriod": "monthly",
+    "month": "2026-10",
+    "budgetAmount": 500,
+    "currency": "USD",
+    "alertThresholds": {
+      "warning": 75,
+      "critical": 90,
+      "exceeded": 100
+    }
+  },
+  {
+    "budgetId": "BUD-PRJ005-GCP-202610",
+    "projectId": "PRJ005",
+    "provider": "GCP",
+    "budgetPeriod": "monthly",
+    "month": "2026-10",
+    "budgetAmount": 450,
+    "currency": "USD",
+    "alertThresholds": {
+      "warning": 75,
+      "critical": 90,
+      "exceeded": 100
+    }
+  },
+  {
+    "budgetId": "BUD-PRJ001-AWS-202611",
+    "projectId": "PRJ001",
+    "provider": "AWS",
+    "budgetPeriod": "monthly",
+    "month": "2026-11",
+    "budgetAmount": 2200,
+    "currency": "USD",
+    "alertThresholds": {
+      "warning": 75,
+      "critical": 90,
+      "exceeded": 100
+    }
+  },
+  {
+    "budgetId": "BUD-PRJ001-Azure-202611",
+    "projectId": "PRJ001",
+    "provider": "Azure",
+    "budgetPeriod": "monthly",
+    "month": "2026-11",
+    "budgetAmount": 1800,
+    "currency": "USD",
+    "alertThresholds": {
+      "warning": 75,
+      "critical": 90,
+      "exceeded": 100
+    }
+  },
+  {
+    "budgetId": "BUD-PRJ002-AWS-202611",
+    "projectId": "PRJ002",
+    "provider": "AWS",
+    "budgetPeriod": "monthly",
+    "month": "2026-11",
+    "budgetAmount": 800,
+    "currency": "USD",
+    "alertThresholds": {
+      "warning": 75,
+      "critical": 90,
+      "exceeded": 100
+    }
+  },
+  {
+    "budgetId": "BUD-PRJ002-GCP-202611",
+    "projectId": "PRJ002",
+    "provider": "GCP",
+    "budgetPeriod": "monthly",
+    "month": "2026-11",
+    "budgetAmount": 750,
+    "currency": "USD",
+    "alertThresholds": {
+      "warning": 75,
+      "critical": 90,
+      "exceeded": 100
+    }
+  },
+  {
+    "budgetId": "BUD-PRJ003-GCP-202611",
+    "projectId": "PRJ003",
+    "provider": "GCP",
+    "budgetPeriod": "monthly",
+    "month": "2026-11",
+    "budgetAmount": 2600,
+    "currency": "USD",
+    "alertThresholds": {
+      "warning": 75,
+      "critical": 90,
+      "exceeded": 100
+    }
+  },
+  {
+    "budgetId": "BUD-PRJ004-Azure-202611",
+    "projectId": "PRJ004",
+    "provider": "Azure",
+    "budgetPeriod": "monthly",
+    "month": "2026-11",
+    "budgetAmount": 1600,
+    "currency": "USD",
+    "alertThresholds": {
+      "warning": 75,
+      "critical": 90,
+      "exceeded": 100
+    }
+  },
+  {
+    "budgetId": "BUD-PRJ005-AWS-202611",
+    "projectId": "PRJ005",
+    "provider": "AWS",
+    "budgetPeriod": "monthly",
+    "month": "2026-11",
+    "budgetAmount": 500,
+    "currency": "USD",
+    "alertThresholds": {
+      "warning": 75,
+      "critical": 90,
+      "exceeded": 100
+    }
+  },
+  {
+    "budgetId": "BUD-PRJ005-GCP-202611",
+    "projectId": "PRJ005",
+    "provider": "GCP",
+    "budgetPeriod": "monthly",
+    "month": "2026-11",
+    "budgetAmount": 450,
+    "currency": "USD",
+    "alertThresholds": {
+      "warning": 75,
+      "critical": 90,
+      "exceeded": 100
+    }
+  }
+]

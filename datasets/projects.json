@@ -1,0 +1,70 @@
+[
+  {
+    "projectId": "PRJ001",
+    "projectName": "E-Commerce Production",
+    "description": "Customer-facing e-commerce application and production services",
+    "department": "Engineering",
+    "owner": "Platform Team",
+    "environment": "Production",
+    "providers": [
+      "AWS",
+      "Azure"
+    ],
+    "status": "Active",
+    "createdAt": "2026-01-10T09:00:00Z"
+  },
+  {
+    "projectId": "PRJ002",
+    "projectName": "Development Environment",
+    "description": "Development, QA and staging workloads",
+    "department": "Development",
+    "owner": "Developer Experience Team",
+    "environment": "Development",
+    "providers": [
+      "AWS",
+      "GCP"
+    ],
+    "status": "Active",
+    "createdAt": "2026-02-15T10:30:00Z"
+  },
+  {
+    "projectId": "PRJ003",
+    "projectName": "AI Analytics Platform",
+    "description": "Data processing, machine learning and analytics workloads",
+    "department": "Data Science",
+    "owner": "AI Team",
+    "environment": "Production",
+    "providers": [
+      "GCP"
+    ],
+    "status": "Active",
+    "createdAt": "2026-03-20T11:00:00Z"
+  },
+  {
+    "projectId": "PRJ004",
+    "projectName": "Customer Support System",
+    "description": "Customer support APIs, web application and integrations",
+    "department": "Operations",
+    "owner": "Support Engineering",
+    "environment": "Production",
+    "providers": [
+      "Azure"
+    ],
+    "status": "Active",
+    "createdAt": "2026-04-05T08:00:00Z"
+  },
+  {
+    "projectId": "PRJ005",
+    "projectName": "Data Backup Infrastructure",
+    "description": "Backup storage, retention and disaster recovery workloads",
+    "department": "IT Operations",
+    "owner": "Infrastructure Team",
+    "environment": "Staging",
+    "providers": [
+      "AWS",
+      "GCP"
+    ],
+    "status": "Active",
+    "createdAt": "2026-05-12T12:00:00Z"
+  }
+]

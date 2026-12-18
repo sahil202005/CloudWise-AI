@@ -1,0 +1,6529 @@
+[
+  {
+    "provider": "GCP",
+    "projectId": "PRJ002",
+    "resourceId": "gce-prj002-01",
+    "resourceName": "dev-test-vm-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-10-01T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 17.5,
+        "peak": 22.6,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 3.11,
+        "total": 8,
+        "utilization": 38.9,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 54.4,
+        "total": 128,
+        "utilization": 42.5,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gce-prj003-01",
+    "resourceName": "ai-analytics-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-10-01T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 77.2,
+        "peak": 94.6,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 6.11,
+        "total": 8,
+        "utilization": 76.4,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 81.0,
+        "total": 128,
+        "utilization": 63.2,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ005",
+    "resourceId": "gce-prj005-01",
+    "resourceName": "backup-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-10-01T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 23.3,
+        "peak": 35.8,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.89,
+        "total": 8,
+        "utilization": 36.1,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 90.7,
+        "total": 128,
+        "utilization": 70.9,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gcs-prj003-data",
+    "resourceName": "analytics-data-bucket",
+    "resourceType": "Cloud Storage Bucket",
+    "region": "asia-south1",
+    "timestamp": "2026-10-01T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 742.7,
+        "total": 1200,
+        "utilization": 61.9,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ002",
+    "resourceId": "gce-prj002-01",
+    "resourceName": "dev-test-vm-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-10-02T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 31.3,
+        "peak": 45.2,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 3.2,
+        "total": 8,
+        "utilization": 40.0,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 52.2,
+        "total": 128,
+        "utilization": 40.8,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gce-prj003-01",
+    "resourceName": "ai-analytics-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-10-02T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 79.9,
+        "peak": 89.0,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 6.07,
+        "total": 8,
+        "utilization": 75.9,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 80.1,
+        "total": 128,
+        "utilization": 62.6,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ005",
+    "resourceId": "gce-prj005-01",
+    "resourceName": "backup-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-10-02T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 20.5,
+        "peak": 37.1,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.66,
+        "total": 8,
+        "utilization": 33.2,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 88.3,
+        "total": 128,
+        "utilization": 69.0,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gcs-prj003-data",
+    "resourceName": "analytics-data-bucket",
+    "resourceType": "Cloud Storage Bucket",
+    "region": "asia-south1",
+    "timestamp": "2026-10-02T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 769.1,
+        "total": 1200,
+        "utilization": 64.1,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ002",
+    "resourceId": "gce-prj002-01",
+    "resourceName": "dev-test-vm-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-10-03T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 21.2,
+        "peak": 31.9,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 3.25,
+        "total": 8,
+        "utilization": 40.6,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 48.1,
+        "total": 128,
+        "utilization": 37.6,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gce-prj003-01",
+    "resourceName": "ai-analytics-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-10-03T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 84.2,
+        "peak": 95.7,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 6.64,
+        "total": 8,
+        "utilization": 83.0,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 82.9,
+        "total": 128,
+        "utilization": 64.8,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ005",
+    "resourceId": "gce-prj005-01",
+    "resourceName": "backup-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-10-03T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 13.0,
+        "peak": 30.0,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.76,
+        "total": 8,
+        "utilization": 34.5,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 83.0,
+        "total": 128,
+        "utilization": 64.8,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gcs-prj003-data",
+    "resourceName": "analytics-data-bucket",
+    "resourceType": "Cloud Storage Bucket",
+    "region": "asia-south1",
+    "timestamp": "2026-10-03T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 715.0,
+        "total": 1200,
+        "utilization": 59.6,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ002",
+    "resourceId": "gce-prj002-01",
+    "resourceName": "dev-test-vm-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-10-04T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 21.5,
+        "peak": 35.0,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 3.04,
+        "total": 8,
+        "utilization": 38.0,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 57.5,
+        "total": 128,
+        "utilization": 44.9,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gce-prj003-01",
+    "resourceName": "ai-analytics-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-10-04T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 78.6,
+        "peak": 88.0,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 6.08,
+        "total": 8,
+        "utilization": 76.0,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 82.9,
+        "total": 128,
+        "utilization": 64.8,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ005",
+    "resourceId": "gce-prj005-01",
+    "resourceName": "backup-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-10-04T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 17.7,
+        "peak": 30.2,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.65,
+        "total": 8,
+        "utilization": 33.1,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 92.8,
+        "total": 128,
+        "utilization": 72.5,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gcs-prj003-data",
+    "resourceName": "analytics-data-bucket",
+    "resourceType": "Cloud Storage Bucket",
+    "region": "asia-south1",
+    "timestamp": "2026-10-04T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 730.8,
+        "total": 1200,
+        "utilization": 60.9,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ002",
+    "resourceId": "gce-prj002-01",
+    "resourceName": "dev-test-vm-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-10-05T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 23.6,
+        "peak": 39.8,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 3.57,
+        "total": 8,
+        "utilization": 44.6,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 52.3,
+        "total": 128,
+        "utilization": 40.8,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gce-prj003-01",
+    "resourceName": "ai-analytics-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-10-05T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 72.4,
+        "peak": 90.0,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 6.83,
+        "total": 8,
+        "utilization": 85.4,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 89.6,
+        "total": 128,
+        "utilization": 70.0,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ005",
+    "resourceId": "gce-prj005-01",
+    "resourceName": "backup-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-10-05T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 22.8,
+        "peak": 40.8,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.93,
+        "total": 8,
+        "utilization": 36.6,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 93.4,
+        "total": 128,
+        "utilization": 72.9,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gcs-prj003-data",
+    "resourceName": "analytics-data-bucket",
+    "resourceType": "Cloud Storage Bucket",
+    "region": "asia-south1",
+    "timestamp": "2026-10-05T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 743.6,
+        "total": 1200,
+        "utilization": 62.0,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ002",
+    "resourceId": "gce-prj002-01",
+    "resourceName": "dev-test-vm-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-10-06T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 34.9,
+        "peak": 48.0,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 3.07,
+        "total": 8,
+        "utilization": 38.4,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 54.2,
+        "total": 128,
+        "utilization": 42.3,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gce-prj003-01",
+    "resourceName": "ai-analytics-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-10-06T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 82.0,
+        "peak": 89.7,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 6.49,
+        "total": 8,
+        "utilization": 81.1,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 91.0,
+        "total": 128,
+        "utilization": 71.1,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ005",
+    "resourceId": "gce-prj005-01",
+    "resourceName": "backup-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-10-06T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 17.8,
+        "peak": 35.0,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.8,
+        "total": 8,
+        "utilization": 35.0,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 86.7,
+        "total": 128,
+        "utilization": 67.7,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gcs-prj003-data",
+    "resourceName": "analytics-data-bucket",
+    "resourceType": "Cloud Storage Bucket",
+    "region": "asia-south1",
+    "timestamp": "2026-10-06T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 726.9,
+        "total": 1200,
+        "utilization": 60.6,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ002",
+    "resourceId": "gce-prj002-01",
+    "resourceName": "dev-test-vm-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-10-07T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 33.1,
+        "peak": 41.5,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 3.08,
+        "total": 8,
+        "utilization": 38.5,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 54.9,
+        "total": 128,
+        "utilization": 42.9,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gce-prj003-01",
+    "resourceName": "ai-analytics-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-10-07T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 88.1,
+        "peak": 98.6,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 6.79,
+        "total": 8,
+        "utilization": 84.9,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 82.7,
+        "total": 128,
+        "utilization": 64.6,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ005",
+    "resourceId": "gce-prj005-01",
+    "resourceName": "backup-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-10-07T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 32.0,
+        "peak": 44.6,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 3.11,
+        "total": 8,
+        "utilization": 38.9,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 92.8,
+        "total": 128,
+        "utilization": 72.5,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gcs-prj003-data",
+    "resourceName": "analytics-data-bucket",
+    "resourceType": "Cloud Storage Bucket",
+    "region": "asia-south1",
+    "timestamp": "2026-10-07T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 815.9,
+        "total": 1200,
+        "utilization": 68.0,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ002",
+    "resourceId": "gce-prj002-01",
+    "resourceName": "dev-test-vm-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-10-08T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 22.7,
+        "peak": 39.8,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 3.54,
+        "total": 8,
+        "utilization": 44.2,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 52.2,
+        "total": 128,
+        "utilization": 40.8,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gce-prj003-01",
+    "resourceName": "ai-analytics-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-10-08T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 88.1,
+        "peak": 100,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 6.8,
+        "total": 8,
+        "utilization": 85.0,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 84.8,
+        "total": 128,
+        "utilization": 66.2,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ005",
+    "resourceId": "gce-prj005-01",
+    "resourceName": "backup-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-10-08T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 23.5,
+        "peak": 32.2,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 3.4,
+        "total": 8,
+        "utilization": 42.5,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 94.5,
+        "total": 128,
+        "utilization": 73.8,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gcs-prj003-data",
+    "resourceName": "analytics-data-bucket",
+    "resourceType": "Cloud Storage Bucket",
+    "region": "asia-south1",
+    "timestamp": "2026-10-08T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 772.3,
+        "total": 1200,
+        "utilization": 64.4,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ002",
+    "resourceId": "gce-prj002-01",
+    "resourceName": "dev-test-vm-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-10-09T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 22.8,
+        "peak": 37.1,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 3.72,
+        "total": 8,
+        "utilization": 46.5,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 54.6,
+        "total": 128,
+        "utilization": 42.6,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gce-prj003-01",
+    "resourceName": "ai-analytics-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-10-09T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 85.5,
+        "peak": 99.1,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 6.47,
+        "total": 8,
+        "utilization": 80.9,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 83.1,
+        "total": 128,
+        "utilization": 64.9,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ005",
+    "resourceId": "gce-prj005-01",
+    "resourceName": "backup-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-10-09T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 33.8,
+        "peak": 46.8,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 3.28,
+        "total": 8,
+        "utilization": 41.0,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 94.1,
+        "total": 128,
+        "utilization": 73.6,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gcs-prj003-data",
+    "resourceName": "analytics-data-bucket",
+    "resourceType": "Cloud Storage Bucket",
+    "region": "asia-south1",
+    "timestamp": "2026-10-09T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 742.4,
+        "total": 1200,
+        "utilization": 61.9,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ002",
+    "resourceId": "gce-prj002-01",
+    "resourceName": "dev-test-vm-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-10-10T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 33.7,
+        "peak": 39.1,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 3.18,
+        "total": 8,
+        "utilization": 39.8,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 51.4,
+        "total": 128,
+        "utilization": 40.1,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gce-prj003-01",
+    "resourceName": "ai-analytics-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-10-10T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 82.6,
+        "peak": 93.0,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 6.88,
+        "total": 8,
+        "utilization": 86.0,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 83.3,
+        "total": 128,
+        "utilization": 65.1,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ005",
+    "resourceId": "gce-prj005-01",
+    "resourceName": "backup-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-10-10T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 21.8,
+        "peak": 27.4,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 3.53,
+        "total": 8,
+        "utilization": 44.1,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 90.5,
+        "total": 128,
+        "utilization": 70.7,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gcs-prj003-data",
+    "resourceName": "analytics-data-bucket",
+    "resourceType": "Cloud Storage Bucket",
+    "region": "asia-south1",
+    "timestamp": "2026-10-10T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 804.2,
+        "total": 1200,
+        "utilization": 67.0,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ002",
+    "resourceId": "gce-prj002-01",
+    "resourceName": "dev-test-vm-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-10-11T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 35.2,
+        "peak": 43.8,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 3.44,
+        "total": 8,
+        "utilization": 43.0,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 55.9,
+        "total": 128,
+        "utilization": 43.7,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gce-prj003-01",
+    "resourceName": "ai-analytics-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-10-11T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 79.5,
+        "peak": 91.6,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 6.44,
+        "total": 8,
+        "utilization": 80.5,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 86.1,
+        "total": 128,
+        "utilization": 67.2,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ005",
+    "resourceId": "gce-prj005-01",
+    "resourceName": "backup-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-10-11T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 28.3,
+        "peak": 43.3,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 3.34,
+        "total": 8,
+        "utilization": 41.8,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 94.1,
+        "total": 128,
+        "utilization": 73.5,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gcs-prj003-data",
+    "resourceName": "analytics-data-bucket",
+    "resourceType": "Cloud Storage Bucket",
+    "region": "asia-south1",
+    "timestamp": "2026-10-11T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 798.4,
+        "total": 1200,
+        "utilization": 66.5,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ002",
+    "resourceId": "gce-prj002-01",
+    "resourceName": "dev-test-vm-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-10-12T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 32.6,
+        "peak": 45.0,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 3.05,
+        "total": 8,
+        "utilization": 38.1,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 53.7,
+        "total": 128,
+        "utilization": 42.0,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gce-prj003-01",
+    "resourceName": "ai-analytics-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-10-12T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 85.0,
+        "peak": 90.6,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 6.34,
+        "total": 8,
+        "utilization": 79.2,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 87.7,
+        "total": 128,
+        "utilization": 68.5,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ005",
+    "resourceId": "gce-prj005-01",
+    "resourceName": "backup-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-10-12T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 34.7,
+        "peak": 49.8,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 3.07,
+        "total": 8,
+        "utilization": 38.4,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 92.2,
+        "total": 128,
+        "utilization": 72.0,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gcs-prj003-data",
+    "resourceName": "analytics-data-bucket",
+    "resourceType": "Cloud Storage Bucket",
+    "region": "asia-south1",
+    "timestamp": "2026-10-12T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 731.9,
+        "total": 1200,
+        "utilization": 61.0,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ002",
+    "resourceId": "gce-prj002-01",
+    "resourceName": "dev-test-vm-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-10-13T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 27.2,
+        "peak": 37.3,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 3.58,
+        "total": 8,
+        "utilization": 44.8,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 59.6,
+        "total": 128,
+        "utilization": 46.6,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gce-prj003-01",
+    "resourceName": "ai-analytics-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-10-13T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 75.4,
+        "peak": 81.7,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 6.79,
+        "total": 8,
+        "utilization": 84.9,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 89.5,
+        "total": 128,
+        "utilization": 69.9,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ005",
+    "resourceId": "gce-prj005-01",
+    "resourceName": "backup-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-10-13T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 31.8,
+        "peak": 49.3,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 3.46,
+        "total": 8,
+        "utilization": 43.2,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 86.7,
+        "total": 128,
+        "utilization": 67.8,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gcs-prj003-data",
+    "resourceName": "analytics-data-bucket",
+    "resourceType": "Cloud Storage Bucket",
+    "region": "asia-south1",
+    "timestamp": "2026-10-13T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 760.3,
+        "total": 1200,
+        "utilization": 63.4,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ002",
+    "resourceId": "gce-prj002-01",
+    "resourceName": "dev-test-vm-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-10-14T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 27.5,
+        "peak": 34.9,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 3.06,
+        "total": 8,
+        "utilization": 38.2,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 58.6,
+        "total": 128,
+        "utilization": 45.8,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gce-prj003-01",
+    "resourceName": "ai-analytics-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-10-14T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 86.2,
+        "peak": 100,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 6.51,
+        "total": 8,
+        "utilization": 81.4,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 92.2,
+        "total": 128,
+        "utilization": 72.0,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ005",
+    "resourceId": "gce-prj005-01",
+    "resourceName": "backup-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-10-14T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 18.9,
+        "peak": 27.9,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.98,
+        "total": 8,
+        "utilization": 37.2,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 92.8,
+        "total": 128,
+        "utilization": 72.5,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gcs-prj003-data",
+    "resourceName": "analytics-data-bucket",
+    "resourceType": "Cloud Storage Bucket",
+    "region": "asia-south1",
+    "timestamp": "2026-10-14T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 759.1,
+        "total": 1200,
+        "utilization": 63.3,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ002",
+    "resourceId": "gce-prj002-01",
+    "resourceName": "dev-test-vm-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-10-15T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 25.0,
+        "peak": 33.0,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 3.11,
+        "total": 8,
+        "utilization": 38.9,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 51.9,
+        "total": 128,
+        "utilization": 40.6,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gce-prj003-01",
+    "resourceName": "ai-analytics-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-10-15T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 72.7,
+        "peak": 90.4,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 6.66,
+        "total": 8,
+        "utilization": 83.2,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 86.0,
+        "total": 128,
+        "utilization": 67.2,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ005",
+    "resourceId": "gce-prj005-01",
+    "resourceName": "backup-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-10-15T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 31.6,
+        "peak": 41.8,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 3.18,
+        "total": 8,
+        "utilization": 39.8,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 94.2,
+        "total": 128,
+        "utilization": 73.6,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gcs-prj003-data",
+    "resourceName": "analytics-data-bucket",
+    "resourceType": "Cloud Storage Bucket",
+    "region": "asia-south1",
+    "timestamp": "2026-10-15T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 725.9,
+        "total": 1200,
+        "utilization": 60.5,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ002",
+    "resourceId": "gce-prj002-01",
+    "resourceName": "dev-test-vm-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-10-16T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 31.2,
+        "peak": 39.0,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 3.78,
+        "total": 8,
+        "utilization": 47.2,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 52.0,
+        "total": 128,
+        "utilization": 40.6,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gce-prj003-01",
+    "resourceName": "ai-analytics-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-10-16T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 73.9,
+        "peak": 78.9,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 6.36,
+        "total": 8,
+        "utilization": 79.5,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 84.0,
+        "total": 128,
+        "utilization": 65.6,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ005",
+    "resourceId": "gce-prj005-01",
+    "resourceName": "backup-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-10-16T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 26.0,
+        "peak": 38.0,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 3.53,
+        "total": 8,
+        "utilization": 44.1,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 90.1,
+        "total": 128,
+        "utilization": 70.4,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gcs-prj003-data",
+    "resourceName": "analytics-data-bucket",
+    "resourceType": "Cloud Storage Bucket",
+    "region": "asia-south1",
+    "timestamp": "2026-10-16T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 716.6,
+        "total": 1200,
+        "utilization": 59.7,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ002",
+    "resourceId": "gce-prj002-01",
+    "resourceName": "dev-test-vm-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-10-17T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 19.6,
+        "peak": 32.1,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 3.77,
+        "total": 8,
+        "utilization": 47.1,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 58.4,
+        "total": 128,
+        "utilization": 45.6,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gce-prj003-01",
+    "resourceName": "ai-analytics-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-10-17T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 86.1,
+        "peak": 91.6,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 6.74,
+        "total": 8,
+        "utilization": 84.2,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 85.9,
+        "total": 128,
+        "utilization": 67.1,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ005",
+    "resourceId": "gce-prj005-01",
+    "resourceName": "backup-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-10-17T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 24.8,
+        "peak": 38.9,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 3.45,
+        "total": 8,
+        "utilization": 43.1,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 89.1,
+        "total": 128,
+        "utilization": 69.6,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gcs-prj003-data",
+    "resourceName": "analytics-data-bucket",
+    "resourceType": "Cloud Storage Bucket",
+    "region": "asia-south1",
+    "timestamp": "2026-10-17T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 774.0,
+        "total": 1200,
+        "utilization": 64.5,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ002",
+    "resourceId": "gce-prj002-01",
+    "resourceName": "dev-test-vm-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-10-18T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 25.5,
+        "peak": 39.6,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 3.72,
+        "total": 8,
+        "utilization": 46.5,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 54.2,
+        "total": 128,
+        "utilization": 42.4,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gce-prj003-01",
+    "resourceName": "ai-analytics-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-10-18T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 84.3,
+        "peak": 91.4,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 6.67,
+        "total": 8,
+        "utilization": 83.4,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 85.5,
+        "total": 128,
+        "utilization": 66.8,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ005",
+    "resourceId": "gce-prj005-01",
+    "resourceName": "backup-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-10-18T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 17.1,
+        "peak": 25.3,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 3.41,
+        "total": 8,
+        "utilization": 42.6,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 95.6,
+        "total": 128,
+        "utilization": 74.7,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gcs-prj003-data",
+    "resourceName": "analytics-data-bucket",
+    "resourceType": "Cloud Storage Bucket",
+    "region": "asia-south1",
+    "timestamp": "2026-10-18T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 769.0,
+        "total": 1200,
+        "utilization": 64.1,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ002",
+    "resourceId": "gce-prj002-01",
+    "resourceName": "dev-test-vm-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-10-19T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 24.1,
+        "peak": 33.3,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 3.39,
+        "total": 8,
+        "utilization": 42.4,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 54.2,
+        "total": 128,
+        "utilization": 42.4,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gce-prj003-01",
+    "resourceName": "ai-analytics-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-10-19T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 78.4,
+        "peak": 93.5,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 6.61,
+        "total": 8,
+        "utilization": 82.6,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 85.2,
+        "total": 128,
+        "utilization": 66.6,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ005",
+    "resourceId": "gce-prj005-01",
+    "resourceName": "backup-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-10-19T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 20.7,
+        "peak": 31.4,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 3.41,
+        "total": 8,
+        "utilization": 42.6,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 94.4,
+        "total": 128,
+        "utilization": 73.7,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gcs-prj003-data",
+    "resourceName": "analytics-data-bucket",
+    "resourceType": "Cloud Storage Bucket",
+    "region": "asia-south1",
+    "timestamp": "2026-10-19T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 757.2,
+        "total": 1200,
+        "utilization": 63.1,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ002",
+    "resourceId": "gce-prj002-01",
+    "resourceName": "dev-test-vm-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-10-20T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 14.9,
+        "peak": 32.8,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 3.42,
+        "total": 8,
+        "utilization": 42.8,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 58.8,
+        "total": 128,
+        "utilization": 45.9,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gce-prj003-01",
+    "resourceName": "ai-analytics-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-10-20T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 72.7,
+        "peak": 89.1,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 6.2,
+        "total": 8,
+        "utilization": 77.5,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 89.1,
+        "total": 128,
+        "utilization": 69.6,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ005",
+    "resourceId": "gce-prj005-01",
+    "resourceName": "backup-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-10-20T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 12.5,
+        "peak": 25.6,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.74,
+        "total": 8,
+        "utilization": 34.2,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 94.1,
+        "total": 128,
+        "utilization": 73.5,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gcs-prj003-data",
+    "resourceName": "analytics-data-bucket",
+    "resourceType": "Cloud Storage Bucket",
+    "region": "asia-south1",
+    "timestamp": "2026-10-20T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 763.3,
+        "total": 1200,
+        "utilization": 63.6,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ002",
+    "resourceId": "gce-prj002-01",
+    "resourceName": "dev-test-vm-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-10-21T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 20.0,
+        "peak": 32.5,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 3.07,
+        "total": 8,
+        "utilization": 38.4,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 55.0,
+        "total": 128,
+        "utilization": 43.0,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gce-prj003-01",
+    "resourceName": "ai-analytics-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-10-21T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 69.0,
+        "peak": 77.6,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 6.86,
+        "total": 8,
+        "utilization": 85.8,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 89.2,
+        "total": 128,
+        "utilization": 69.7,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ005",
+    "resourceId": "gce-prj005-01",
+    "resourceName": "backup-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-10-21T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 18.5,
+        "peak": 32.8,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 3.14,
+        "total": 8,
+        "utilization": 39.2,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 91.9,
+        "total": 128,
+        "utilization": 71.8,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gcs-prj003-data",
+    "resourceName": "analytics-data-bucket",
+    "resourceType": "Cloud Storage Bucket",
+    "region": "asia-south1",
+    "timestamp": "2026-10-21T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 816.4,
+        "total": 1200,
+        "utilization": 68.0,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ002",
+    "resourceId": "gce-prj002-01",
+    "resourceName": "dev-test-vm-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-10-22T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 24.0,
+        "peak": 38.7,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 3.22,
+        "total": 8,
+        "utilization": 40.2,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 57.1,
+        "total": 128,
+        "utilization": 44.6,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gce-prj003-01",
+    "resourceName": "ai-analytics-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-10-22T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 64.7,
+        "peak": 82.3,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 6.81,
+        "total": 8,
+        "utilization": 85.1,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 83.6,
+        "total": 128,
+        "utilization": 65.3,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ005",
+    "resourceId": "gce-prj005-01",
+    "resourceName": "backup-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-10-22T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 17.6,
+        "peak": 34.8,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 3.07,
+        "total": 8,
+        "utilization": 38.4,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 93.1,
+        "total": 128,
+        "utilization": 72.7,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gcs-prj003-data",
+    "resourceName": "analytics-data-bucket",
+    "resourceType": "Cloud Storage Bucket",
+    "region": "asia-south1",
+    "timestamp": "2026-10-22T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 814.1,
+        "total": 1200,
+        "utilization": 67.8,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ002",
+    "resourceId": "gce-prj002-01",
+    "resourceName": "dev-test-vm-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-10-23T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 20.2,
+        "peak": 30.7,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 3.39,
+        "total": 8,
+        "utilization": 42.4,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 58.2,
+        "total": 128,
+        "utilization": 45.5,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gce-prj003-01",
+    "resourceName": "ai-analytics-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-10-23T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 64.0,
+        "peak": 75.3,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 6.32,
+        "total": 8,
+        "utilization": 79.0,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 82.8,
+        "total": 128,
+        "utilization": 64.7,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ005",
+    "resourceId": "gce-prj005-01",
+    "resourceName": "backup-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-10-23T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 11.2,
+        "peak": 17.8,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.87,
+        "total": 8,
+        "utilization": 35.9,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 86.3,
+        "total": 128,
+        "utilization": 67.4,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gcs-prj003-data",
+    "resourceName": "analytics-data-bucket",
+    "resourceType": "Cloud Storage Bucket",
+    "region": "asia-south1",
+    "timestamp": "2026-10-23T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 785.0,
+        "total": 1200,
+        "utilization": 65.4,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ002",
+    "resourceId": "gce-prj002-01",
+    "resourceName": "dev-test-vm-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-10-24T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 10.6,
+        "peak": 17.8,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.85,
+        "total": 8,
+        "utilization": 35.6,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 50.8,
+        "total": 128,
+        "utilization": 39.7,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gce-prj003-01",
+    "resourceName": "ai-analytics-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-10-24T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 60.7,
+        "peak": 68.8,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 5.96,
+        "total": 8,
+        "utilization": 74.5,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 89.6,
+        "total": 128,
+        "utilization": 70.0,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ005",
+    "resourceId": "gce-prj005-01",
+    "resourceName": "backup-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-10-24T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 19.4,
+        "peak": 35.7,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.54,
+        "total": 8,
+        "utilization": 31.8,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 92.1,
+        "total": 128,
+        "utilization": 71.9,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gcs-prj003-data",
+    "resourceName": "analytics-data-bucket",
+    "resourceType": "Cloud Storage Bucket",
+    "region": "asia-south1",
+    "timestamp": "2026-10-24T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 715.3,
+        "total": 1200,
+        "utilization": 59.6,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ002",
+    "resourceId": "gce-prj002-01",
+    "resourceName": "dev-test-vm-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-10-25T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 16.9,
+        "peak": 33.0,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.78,
+        "total": 8,
+        "utilization": 34.8,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 55.0,
+        "total": 128,
+        "utilization": 43.0,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gce-prj003-01",
+    "resourceName": "ai-analytics-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-10-25T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 71.5,
+        "peak": 82.4,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 6.47,
+        "total": 8,
+        "utilization": 80.9,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 83.3,
+        "total": 128,
+        "utilization": 65.1,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ005",
+    "resourceId": "gce-prj005-01",
+    "resourceName": "backup-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-10-25T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 16.5,
+        "peak": 31.1,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.53,
+        "total": 8,
+        "utilization": 31.6,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 84.7,
+        "total": 128,
+        "utilization": 66.1,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gcs-prj003-data",
+    "resourceName": "analytics-data-bucket",
+    "resourceType": "Cloud Storage Bucket",
+    "region": "asia-south1",
+    "timestamp": "2026-10-25T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 775.4,
+        "total": 1200,
+        "utilization": 64.6,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ002",
+    "resourceId": "gce-prj002-01",
+    "resourceName": "dev-test-vm-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-10-26T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 12.2,
+        "peak": 27.7,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 3.26,
+        "total": 8,
+        "utilization": 40.8,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 53.3,
+        "total": 128,
+        "utilization": 41.7,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gce-prj003-01",
+    "resourceName": "ai-analytics-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-10-26T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 73.9,
+        "peak": 87.3,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 6.5,
+        "total": 8,
+        "utilization": 81.2,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 87.0,
+        "total": 128,
+        "utilization": 68.0,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ005",
+    "resourceId": "gce-prj005-01",
+    "resourceName": "backup-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-10-26T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 8.7,
+        "peak": 14.1,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.52,
+        "total": 8,
+        "utilization": 31.5,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 89.8,
+        "total": 128,
+        "utilization": 70.1,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gcs-prj003-data",
+    "resourceName": "analytics-data-bucket",
+    "resourceType": "Cloud Storage Bucket",
+    "region": "asia-south1",
+    "timestamp": "2026-10-26T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 748.9,
+        "total": 1200,
+        "utilization": 62.4,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ002",
+    "resourceId": "gce-prj002-01",
+    "resourceName": "dev-test-vm-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-10-27T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 12.5,
+        "peak": 23.8,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.82,
+        "total": 8,
+        "utilization": 35.2,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 54.0,
+        "total": 128,
+        "utilization": 42.2,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gce-prj003-01",
+    "resourceName": "ai-analytics-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-10-27T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 58.4,
+        "peak": 63.5,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 6.11,
+        "total": 8,
+        "utilization": 76.4,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 86.5,
+        "total": 128,
+        "utilization": 67.5,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ005",
+    "resourceId": "gce-prj005-01",
+    "resourceName": "backup-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-10-27T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 15.0,
+        "peak": 31.2,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 3.0,
+        "total": 8,
+        "utilization": 37.5,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 83.6,
+        "total": 128,
+        "utilization": 65.3,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gcs-prj003-data",
+    "resourceName": "analytics-data-bucket",
+    "resourceType": "Cloud Storage Bucket",
+    "region": "asia-south1",
+    "timestamp": "2026-10-27T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 811.5,
+        "total": 1200,
+        "utilization": 67.6,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ002",
+    "resourceId": "gce-prj002-01",
+    "resourceName": "dev-test-vm-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-10-28T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 11.5,
+        "peak": 20.9,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.8,
+        "total": 8,
+        "utilization": 35.0,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 50.1,
+        "total": 128,
+        "utilization": 39.1,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gce-prj003-01",
+    "resourceName": "ai-analytics-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-10-28T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 65.4,
+        "peak": 82.1,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 5.84,
+        "total": 8,
+        "utilization": 73.0,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 85.1,
+        "total": 128,
+        "utilization": 66.5,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ005",
+    "resourceId": "gce-prj005-01",
+    "resourceName": "backup-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-10-28T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 13.6,
+        "peak": 28.4,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.7,
+        "total": 8,
+        "utilization": 33.8,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 90.2,
+        "total": 128,
+        "utilization": 70.5,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gcs-prj003-data",
+    "resourceName": "analytics-data-bucket",
+    "resourceType": "Cloud Storage Bucket",
+    "region": "asia-south1",
+    "timestamp": "2026-10-28T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 784.2,
+        "total": 1200,
+        "utilization": 65.4,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ002",
+    "resourceId": "gce-prj002-01",
+    "resourceName": "dev-test-vm-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-10-29T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 18.7,
+        "peak": 29.7,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.99,
+        "total": 8,
+        "utilization": 37.4,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 51.4,
+        "total": 128,
+        "utilization": 40.1,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gce-prj003-01",
+    "resourceName": "ai-analytics-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-10-29T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 69.7,
+        "peak": 85.2,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 6.42,
+        "total": 8,
+        "utilization": 80.2,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 84.1,
+        "total": 128,
+        "utilization": 65.7,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ005",
+    "resourceId": "gce-prj005-01",
+    "resourceName": "backup-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-10-29T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 5.0,
+        "peak": 16.8,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.61,
+        "total": 8,
+        "utilization": 32.6,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 86.5,
+        "total": 128,
+        "utilization": 67.6,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gcs-prj003-data",
+    "resourceName": "analytics-data-bucket",
+    "resourceType": "Cloud Storage Bucket",
+    "region": "asia-south1",
+    "timestamp": "2026-10-29T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 757.1,
+        "total": 1200,
+        "utilization": 63.1,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ002",
+    "resourceId": "gce-prj002-01",
+    "resourceName": "dev-test-vm-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-10-30T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 20.5,
+        "peak": 33.3,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 3.01,
+        "total": 8,
+        "utilization": 37.6,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 49.8,
+        "total": 128,
+        "utilization": 38.9,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gce-prj003-01",
+    "resourceName": "ai-analytics-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-10-30T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 62.0,
+        "peak": 77.6,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 5.96,
+        "total": 8,
+        "utilization": 74.5,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 87.2,
+        "total": 128,
+        "utilization": 68.1,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ005",
+    "resourceId": "gce-prj005-01",
+    "resourceName": "backup-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-10-30T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 16.2,
+        "peak": 23.0,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.6,
+        "total": 8,
+        "utilization": 32.5,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 83.9,
+        "total": 128,
+        "utilization": 65.6,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gcs-prj003-data",
+    "resourceName": "analytics-data-bucket",
+    "resourceType": "Cloud Storage Bucket",
+    "region": "asia-south1",
+    "timestamp": "2026-10-30T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 800.5,
+        "total": 1200,
+        "utilization": 66.7,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ002",
+    "resourceId": "gce-prj002-01",
+    "resourceName": "dev-test-vm-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-10-31T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 12.5,
+        "peak": 23.3,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.64,
+        "total": 8,
+        "utilization": 33.0,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 53.0,
+        "total": 128,
+        "utilization": 41.4,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gce-prj003-01",
+    "resourceName": "ai-analytics-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-10-31T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 62.3,
+        "peak": 78.2,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 6.26,
+        "total": 8,
+        "utilization": 78.2,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 83.4,
+        "total": 128,
+        "utilization": 65.2,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ005",
+    "resourceId": "gce-prj005-01",
+    "resourceName": "backup-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-10-31T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 5.4,
+        "peak": 17.6,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.68,
+        "total": 8,
+        "utilization": 33.5,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 90.1,
+        "total": 128,
+        "utilization": 70.4,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gcs-prj003-data",
+    "resourceName": "analytics-data-bucket",
+    "resourceType": "Cloud Storage Bucket",
+    "region": "asia-south1",
+    "timestamp": "2026-10-31T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 742.2,
+        "total": 1200,
+        "utilization": 61.9,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ002",
+    "resourceId": "gce-prj002-01",
+    "resourceName": "dev-test-vm-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-11-01T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 20.8,
+        "peak": 36.1,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 3.04,
+        "total": 8,
+        "utilization": 38.0,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 51.6,
+        "total": 128,
+        "utilization": 40.3,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gce-prj003-01",
+    "resourceName": "ai-analytics-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-11-01T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 62.5,
+        "peak": 69.3,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 6.24,
+        "total": 8,
+        "utilization": 78.0,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 85.3,
+        "total": 128,
+        "utilization": 66.7,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ005",
+    "resourceId": "gce-prj005-01",
+    "resourceName": "backup-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-11-01T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 6.7,
+        "peak": 22.1,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.17,
+        "total": 8,
+        "utilization": 27.1,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 85.1,
+        "total": 128,
+        "utilization": 66.5,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gcs-prj003-data",
+    "resourceName": "analytics-data-bucket",
+    "resourceType": "Cloud Storage Bucket",
+    "region": "asia-south1",
+    "timestamp": "2026-11-01T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 779.6,
+        "total": 1200,
+        "utilization": 65.0,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ002",
+    "resourceId": "gce-prj002-01",
+    "resourceName": "dev-test-vm-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-11-02T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 12.9,
+        "peak": 30.7,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.71,
+        "total": 8,
+        "utilization": 33.9,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 51.0,
+        "total": 128,
+        "utilization": 39.9,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gce-prj003-01",
+    "resourceName": "ai-analytics-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-11-02T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 58.9,
+        "peak": 73.5,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 6.17,
+        "total": 8,
+        "utilization": 77.1,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 81.3,
+        "total": 128,
+        "utilization": 63.6,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ005",
+    "resourceId": "gce-prj005-01",
+    "resourceName": "backup-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-11-02T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 12.8,
+        "peak": 27.9,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.75,
+        "total": 8,
+        "utilization": 34.4,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 81.0,
+        "total": 128,
+        "utilization": 63.3,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gcs-prj003-data",
+    "resourceName": "analytics-data-bucket",
+    "resourceType": "Cloud Storage Bucket",
+    "region": "asia-south1",
+    "timestamp": "2026-11-02T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 731.9,
+        "total": 1200,
+        "utilization": 61.0,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ002",
+    "resourceId": "gce-prj002-01",
+    "resourceName": "dev-test-vm-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-11-03T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 22.0,
+        "peak": 33.4,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.62,
+        "total": 8,
+        "utilization": 32.8,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 54.1,
+        "total": 128,
+        "utilization": 42.3,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gce-prj003-01",
+    "resourceName": "ai-analytics-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-11-03T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 74.4,
+        "peak": 88.9,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 5.92,
+        "total": 8,
+        "utilization": 74.0,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 85.6,
+        "total": 128,
+        "utilization": 66.9,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ005",
+    "resourceId": "gce-prj005-01",
+    "resourceName": "backup-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-11-03T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 9.3,
+        "peak": 18.9,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.1,
+        "total": 8,
+        "utilization": 26.2,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 88.9,
+        "total": 128,
+        "utilization": 69.5,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gcs-prj003-data",
+    "resourceName": "analytics-data-bucket",
+    "resourceType": "Cloud Storage Bucket",
+    "region": "asia-south1",
+    "timestamp": "2026-11-03T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 821.7,
+        "total": 1200,
+        "utilization": 68.5,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ002",
+    "resourceId": "gce-prj002-01",
+    "resourceName": "dev-test-vm-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-11-04T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 19.7,
+        "peak": 34.6,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 3.04,
+        "total": 8,
+        "utilization": 38.0,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 47.6,
+        "total": 128,
+        "utilization": 37.2,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gce-prj003-01",
+    "resourceName": "ai-analytics-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-11-04T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 69.3,
+        "peak": 77.5,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 5.8,
+        "total": 8,
+        "utilization": 72.5,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 83.7,
+        "total": 128,
+        "utilization": 65.4,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ005",
+    "resourceId": "gce-prj005-01",
+    "resourceName": "backup-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-11-04T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 12.7,
+        "peak": 23.5,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.14,
+        "total": 8,
+        "utilization": 26.8,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 88.4,
+        "total": 128,
+        "utilization": 69.0,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gcs-prj003-data",
+    "resourceName": "analytics-data-bucket",
+    "resourceType": "Cloud Storage Bucket",
+    "region": "asia-south1",
+    "timestamp": "2026-11-04T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 789.8,
+        "total": 1200,
+        "utilization": 65.8,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ002",
+    "resourceId": "gce-prj002-01",
+    "resourceName": "dev-test-vm-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-11-05T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 10.5,
+        "peak": 26.0,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.71,
+        "total": 8,
+        "utilization": 33.9,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 47.2,
+        "total": 128,
+        "utilization": 36.9,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gce-prj003-01",
+    "resourceName": "ai-analytics-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-11-05T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 71.9,
+        "peak": 89.9,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 5.53,
+        "total": 8,
+        "utilization": 69.1,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 79.9,
+        "total": 128,
+        "utilization": 62.4,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ005",
+    "resourceId": "gce-prj005-01",
+    "resourceName": "backup-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-11-05T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 18.6,
+        "peak": 36.1,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.53,
+        "total": 8,
+        "utilization": 31.6,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 81.2,
+        "total": 128,
+        "utilization": 63.4,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gcs-prj003-data",
+    "resourceName": "analytics-data-bucket",
+    "resourceType": "Cloud Storage Bucket",
+    "region": "asia-south1",
+    "timestamp": "2026-11-05T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 722.9,
+        "total": 1200,
+        "utilization": 60.2,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ002",
+    "resourceId": "gce-prj002-01",
+    "resourceName": "dev-test-vm-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-11-06T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 26.6,
+        "peak": 40.9,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.37,
+        "total": 8,
+        "utilization": 29.6,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 49.9,
+        "total": 128,
+        "utilization": 39.0,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gce-prj003-01",
+    "resourceName": "ai-analytics-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-11-06T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 77.0,
+        "peak": 82.3,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 5.9,
+        "total": 8,
+        "utilization": 73.8,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 84.9,
+        "total": 128,
+        "utilization": 66.3,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ005",
+    "resourceId": "gce-prj005-01",
+    "resourceName": "backup-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-11-06T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 15.2,
+        "peak": 24.1,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.65,
+        "total": 8,
+        "utilization": 33.1,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 86.0,
+        "total": 128,
+        "utilization": 67.2,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gcs-prj003-data",
+    "resourceName": "analytics-data-bucket",
+    "resourceType": "Cloud Storage Bucket",
+    "region": "asia-south1",
+    "timestamp": "2026-11-06T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 766.1,
+        "total": 1200,
+        "utilization": 63.8,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ002",
+    "resourceId": "gce-prj002-01",
+    "resourceName": "dev-test-vm-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-11-07T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 19.1,
+        "peak": 35.3,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.73,
+        "total": 8,
+        "utilization": 34.1,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 45.5,
+        "total": 128,
+        "utilization": 35.5,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gce-prj003-01",
+    "resourceName": "ai-analytics-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-11-07T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 70.2,
+        "peak": 85.1,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 5.9,
+        "total": 8,
+        "utilization": 73.8,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 79.4,
+        "total": 128,
+        "utilization": 62.0,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ005",
+    "resourceId": "gce-prj005-01",
+    "resourceName": "backup-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-11-07T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 16.9,
+        "peak": 28.0,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.71,
+        "total": 8,
+        "utilization": 33.9,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 85.5,
+        "total": 128,
+        "utilization": 66.8,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gcs-prj003-data",
+    "resourceName": "analytics-data-bucket",
+    "resourceType": "Cloud Storage Bucket",
+    "region": "asia-south1",
+    "timestamp": "2026-11-07T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 813.9,
+        "total": 1200,
+        "utilization": 67.8,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ002",
+    "resourceId": "gce-prj002-01",
+    "resourceName": "dev-test-vm-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-11-08T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 27.2,
+        "peak": 42.0,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.51,
+        "total": 8,
+        "utilization": 31.4,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 52.3,
+        "total": 128,
+        "utilization": 40.9,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gce-prj003-01",
+    "resourceName": "ai-analytics-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-11-08T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 74.6,
+        "peak": 81.4,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 5.84,
+        "total": 8,
+        "utilization": 73.0,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 76.4,
+        "total": 128,
+        "utilization": 59.7,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ005",
+    "resourceId": "gce-prj005-01",
+    "resourceName": "backup-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-11-08T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 15.8,
+        "peak": 30.0,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.66,
+        "total": 8,
+        "utilization": 33.2,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 84.0,
+        "total": 128,
+        "utilization": 65.6,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gcs-prj003-data",
+    "resourceName": "analytics-data-bucket",
+    "resourceType": "Cloud Storage Bucket",
+    "region": "asia-south1",
+    "timestamp": "2026-11-08T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 788.9,
+        "total": 1200,
+        "utilization": 65.7,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ002",
+    "resourceId": "gce-prj002-01",
+    "resourceName": "dev-test-vm-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-11-09T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 29.4,
+        "peak": 34.8,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.36,
+        "total": 8,
+        "utilization": 29.5,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 49.5,
+        "total": 128,
+        "utilization": 38.7,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gce-prj003-01",
+    "resourceName": "ai-analytics-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-11-09T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 69.7,
+        "peak": 76.7,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 5.46,
+        "total": 8,
+        "utilization": 68.2,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 79.0,
+        "total": 128,
+        "utilization": 61.7,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ005",
+    "resourceId": "gce-prj005-01",
+    "resourceName": "backup-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-11-09T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 20.3,
+        "peak": 37.2,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.26,
+        "total": 8,
+        "utilization": 28.2,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 80.1,
+        "total": 128,
+        "utilization": 62.6,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gcs-prj003-data",
+    "resourceName": "analytics-data-bucket",
+    "resourceType": "Cloud Storage Bucket",
+    "region": "asia-south1",
+    "timestamp": "2026-11-09T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 794.5,
+        "total": 1200,
+        "utilization": 66.2,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ002",
+    "resourceId": "gce-prj002-01",
+    "resourceName": "dev-test-vm-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-11-10T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 21.7,
+        "peak": 31.7,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.35,
+        "total": 8,
+        "utilization": 29.4,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 49.3,
+        "total": 128,
+        "utilization": 38.5,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gce-prj003-01",
+    "resourceName": "ai-analytics-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-11-10T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 82.5,
+        "peak": 91.2,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 6.22,
+        "total": 8,
+        "utilization": 77.8,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 83.9,
+        "total": 128,
+        "utilization": 65.5,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ005",
+    "resourceId": "gce-prj005-01",
+    "resourceName": "backup-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-11-10T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 23.2,
+        "peak": 36.9,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.49,
+        "total": 8,
+        "utilization": 31.1,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 80.7,
+        "total": 128,
+        "utilization": 63.0,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gcs-prj003-data",
+    "resourceName": "analytics-data-bucket",
+    "resourceType": "Cloud Storage Bucket",
+    "region": "asia-south1",
+    "timestamp": "2026-11-10T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 757.6,
+        "total": 1200,
+        "utilization": 63.1,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ002",
+    "resourceId": "gce-prj002-01",
+    "resourceName": "dev-test-vm-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-11-11T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 27.9,
+        "peak": 45.1,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.7,
+        "total": 8,
+        "utilization": 33.8,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 49.7,
+        "total": 128,
+        "utilization": 38.8,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gce-prj003-01",
+    "resourceName": "ai-analytics-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-11-11T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 73.5,
+        "peak": 90.5,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 6.18,
+        "total": 8,
+        "utilization": 77.2,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 77.4,
+        "total": 128,
+        "utilization": 60.4,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ005",
+    "resourceId": "gce-prj005-01",
+    "resourceName": "backup-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-11-11T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 19.3,
+        "peak": 30.7,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.82,
+        "total": 8,
+        "utilization": 35.2,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 83.7,
+        "total": 128,
+        "utilization": 65.4,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gcs-prj003-data",
+    "resourceName": "analytics-data-bucket",
+    "resourceType": "Cloud Storage Bucket",
+    "region": "asia-south1",
+    "timestamp": "2026-11-11T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 731.1,
+        "total": 1200,
+        "utilization": 60.9,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ002",
+    "resourceId": "gce-prj002-01",
+    "resourceName": "dev-test-vm-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-11-12T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 22.9,
+        "peak": 31.1,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.41,
+        "total": 8,
+        "utilization": 30.1,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 45.6,
+        "total": 128,
+        "utilization": 35.6,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gce-prj003-01",
+    "resourceName": "ai-analytics-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-11-12T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 75.7,
+        "peak": 84.6,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 6.1,
+        "total": 8,
+        "utilization": 76.2,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 85.3,
+        "total": 128,
+        "utilization": 66.6,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ005",
+    "resourceId": "gce-prj005-01",
+    "resourceName": "backup-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-11-12T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 20.9,
+        "peak": 29.7,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.15,
+        "total": 8,
+        "utilization": 26.9,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 87.5,
+        "total": 128,
+        "utilization": 68.3,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gcs-prj003-data",
+    "resourceName": "analytics-data-bucket",
+    "resourceType": "Cloud Storage Bucket",
+    "region": "asia-south1",
+    "timestamp": "2026-11-12T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 726.4,
+        "total": 1200,
+        "utilization": 60.5,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ002",
+    "resourceId": "gce-prj002-01",
+    "resourceName": "dev-test-vm-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-11-13T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 21.9,
+        "peak": 34.4,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.76,
+        "total": 8,
+        "utilization": 34.5,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 47.4,
+        "total": 128,
+        "utilization": 37.1,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gce-prj003-01",
+    "resourceName": "ai-analytics-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-11-13T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 78.2,
+        "peak": 85.9,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 5.94,
+        "total": 8,
+        "utilization": 74.2,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 76.7,
+        "total": 128,
+        "utilization": 59.9,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ005",
+    "resourceId": "gce-prj005-01",
+    "resourceName": "backup-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-11-13T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 23.3,
+        "peak": 35.8,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.74,
+        "total": 8,
+        "utilization": 34.2,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 85.7,
+        "total": 128,
+        "utilization": 67.0,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gcs-prj003-data",
+    "resourceName": "analytics-data-bucket",
+    "resourceType": "Cloud Storage Bucket",
+    "region": "asia-south1",
+    "timestamp": "2026-11-13T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 827.3,
+        "total": 1200,
+        "utilization": 68.9,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ002",
+    "resourceId": "gce-prj002-01",
+    "resourceName": "dev-test-vm-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-11-14T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 32.4,
+        "peak": 41.9,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.79,
+        "total": 8,
+        "utilization": 34.9,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 49.0,
+        "total": 128,
+        "utilization": 38.3,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gce-prj003-01",
+    "resourceName": "ai-analytics-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-11-14T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 82.4,
+        "peak": 90.3,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 5.98,
+        "total": 8,
+        "utilization": 74.8,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 83.0,
+        "total": 128,
+        "utilization": 64.9,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ005",
+    "resourceId": "gce-prj005-01",
+    "resourceName": "backup-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-11-14T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 29.4,
+        "peak": 39.9,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.21,
+        "total": 8,
+        "utilization": 27.6,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 86.4,
+        "total": 128,
+        "utilization": 67.5,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gcs-prj003-data",
+    "resourceName": "analytics-data-bucket",
+    "resourceType": "Cloud Storage Bucket",
+    "region": "asia-south1",
+    "timestamp": "2026-11-14T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 732.7,
+        "total": 1200,
+        "utilization": 61.1,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ002",
+    "resourceId": "gce-prj002-01",
+    "resourceName": "dev-test-vm-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-11-15T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 32.0,
+        "peak": 40.9,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.93,
+        "total": 8,
+        "utilization": 36.6,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 45.7,
+        "total": 128,
+        "utilization": 35.7,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gce-prj003-01",
+    "resourceName": "ai-analytics-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-11-15T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 85.0,
+        "peak": 90.8,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 5.77,
+        "total": 8,
+        "utilization": 72.1,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 78.8,
+        "total": 128,
+        "utilization": 61.5,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ005",
+    "resourceId": "gce-prj005-01",
+    "resourceName": "backup-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-11-15T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 25.1,
+        "peak": 39.9,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.27,
+        "total": 8,
+        "utilization": 28.4,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 82.1,
+        "total": 128,
+        "utilization": 64.1,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gcs-prj003-data",
+    "resourceName": "analytics-data-bucket",
+    "resourceType": "Cloud Storage Bucket",
+    "region": "asia-south1",
+    "timestamp": "2026-11-15T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 792.9,
+        "total": 1200,
+        "utilization": 66.1,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ002",
+    "resourceId": "gce-prj002-01",
+    "resourceName": "dev-test-vm-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-11-16T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 32.5,
+        "peak": 47.4,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 3.14,
+        "total": 8,
+        "utilization": 39.2,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 44.5,
+        "total": 128,
+        "utilization": 34.7,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gce-prj003-01",
+    "resourceName": "ai-analytics-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-11-16T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 83.8,
+        "peak": 93.1,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 6.02,
+        "total": 8,
+        "utilization": 75.2,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 84.7,
+        "total": 128,
+        "utilization": 66.2,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ005",
+    "resourceId": "gce-prj005-01",
+    "resourceName": "backup-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-11-16T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 27.7,
+        "peak": 39.6,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.82,
+        "total": 8,
+        "utilization": 35.2,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 82.3,
+        "total": 128,
+        "utilization": 64.3,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gcs-prj003-data",
+    "resourceName": "analytics-data-bucket",
+    "resourceType": "Cloud Storage Bucket",
+    "region": "asia-south1",
+    "timestamp": "2026-11-16T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 767.7,
+        "total": 1200,
+        "utilization": 64.0,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ002",
+    "resourceId": "gce-prj002-01",
+    "resourceName": "dev-test-vm-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-11-17T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 29.1,
+        "peak": 42.6,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 3.15,
+        "total": 8,
+        "utilization": 39.4,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 47.8,
+        "total": 128,
+        "utilization": 37.4,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gce-prj003-01",
+    "resourceName": "ai-analytics-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-11-17T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 79.1,
+        "peak": 92.5,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 6.34,
+        "total": 8,
+        "utilization": 79.2,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 85.9,
+        "total": 128,
+        "utilization": 67.1,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ005",
+    "resourceId": "gce-prj005-01",
+    "resourceName": "backup-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-11-17T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 32.5,
+        "peak": 47.5,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 3.0,
+        "total": 8,
+        "utilization": 37.5,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 85.4,
+        "total": 128,
+        "utilization": 66.7,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gcs-prj003-data",
+    "resourceName": "analytics-data-bucket",
+    "resourceType": "Cloud Storage Bucket",
+    "region": "asia-south1",
+    "timestamp": "2026-11-17T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 792.9,
+        "total": 1200,
+        "utilization": 66.1,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ002",
+    "resourceId": "gce-prj002-01",
+    "resourceName": "dev-test-vm-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-11-18T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 33.7,
+        "peak": 40.1,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 3.17,
+        "total": 8,
+        "utilization": 39.6,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 52.3,
+        "total": 128,
+        "utilization": 40.8,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gce-prj003-01",
+    "resourceName": "ai-analytics-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-11-18T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 77.3,
+        "peak": 92.9,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 5.88,
+        "total": 8,
+        "utilization": 73.5,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 81.6,
+        "total": 128,
+        "utilization": 63.8,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ005",
+    "resourceId": "gce-prj005-01",
+    "resourceName": "backup-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-11-18T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 31.1,
+        "peak": 43.2,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.36,
+        "total": 8,
+        "utilization": 29.5,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 82.7,
+        "total": 128,
+        "utilization": 64.6,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gcs-prj003-data",
+    "resourceName": "analytics-data-bucket",
+    "resourceType": "Cloud Storage Bucket",
+    "region": "asia-south1",
+    "timestamp": "2026-11-18T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 768.0,
+        "total": 1200,
+        "utilization": 64.0,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ002",
+    "resourceId": "gce-prj002-01",
+    "resourceName": "dev-test-vm-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-11-19T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 23.1,
+        "peak": 40.6,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 3.32,
+        "total": 8,
+        "utilization": 41.5,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 46.4,
+        "total": 128,
+        "utilization": 36.3,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gce-prj003-01",
+    "resourceName": "ai-analytics-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-11-19T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 86.6,
+        "peak": 92.6,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 6.35,
+        "total": 8,
+        "utilization": 79.4,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 80.6,
+        "total": 128,
+        "utilization": 63.0,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ005",
+    "resourceId": "gce-prj005-01",
+    "resourceName": "backup-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-11-19T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 34.2,
+        "peak": 50.1,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.38,
+        "total": 8,
+        "utilization": 29.8,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 83.5,
+        "total": 128,
+        "utilization": 65.3,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gcs-prj003-data",
+    "resourceName": "analytics-data-bucket",
+    "resourceType": "Cloud Storage Bucket",
+    "region": "asia-south1",
+    "timestamp": "2026-11-19T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 755.6,
+        "total": 1200,
+        "utilization": 63.0,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ002",
+    "resourceId": "gce-prj002-01",
+    "resourceName": "dev-test-vm-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-11-20T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 33.4,
+        "peak": 42.5,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 3.13,
+        "total": 8,
+        "utilization": 39.1,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 51.1,
+        "total": 128,
+        "utilization": 39.9,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gce-prj003-01",
+    "resourceName": "ai-analytics-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-11-20T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 74.1,
+        "peak": 82.6,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 6.07,
+        "total": 8,
+        "utilization": 75.9,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 80.5,
+        "total": 128,
+        "utilization": 62.9,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ005",
+    "resourceId": "gce-prj005-01",
+    "resourceName": "backup-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-11-20T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 22.7,
+        "peak": 39.4,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.7,
+        "total": 8,
+        "utilization": 33.8,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 80.2,
+        "total": 128,
+        "utilization": 62.7,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gcs-prj003-data",
+    "resourceName": "analytics-data-bucket",
+    "resourceType": "Cloud Storage Bucket",
+    "region": "asia-south1",
+    "timestamp": "2026-11-20T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 728.3,
+        "total": 1200,
+        "utilization": 60.7,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ002",
+    "resourceId": "gce-prj002-01",
+    "resourceName": "dev-test-vm-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-11-21T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 36.4,
+        "peak": 51.8,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.94,
+        "total": 8,
+        "utilization": 36.8,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 50.2,
+        "total": 128,
+        "utilization": 39.2,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gce-prj003-01",
+    "resourceName": "ai-analytics-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-11-21T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 78.5,
+        "peak": 96.2,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 6.53,
+        "total": 8,
+        "utilization": 81.6,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 85.9,
+        "total": 128,
+        "utilization": 67.1,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ005",
+    "resourceId": "gce-prj005-01",
+    "resourceName": "backup-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-11-21T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 21.1,
+        "peak": 31.2,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.74,
+        "total": 8,
+        "utilization": 34.2,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 88.1,
+        "total": 128,
+        "utilization": 68.8,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gcs-prj003-data",
+    "resourceName": "analytics-data-bucket",
+    "resourceType": "Cloud Storage Bucket",
+    "region": "asia-south1",
+    "timestamp": "2026-11-21T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 773.5,
+        "total": 1200,
+        "utilization": 64.5,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ002",
+    "resourceId": "gce-prj002-01",
+    "resourceName": "dev-test-vm-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-11-22T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 32.8,
+        "peak": 44.0,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.79,
+        "total": 8,
+        "utilization": 34.9,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 54.4,
+        "total": 128,
+        "utilization": 42.5,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gce-prj003-01",
+    "resourceName": "ai-analytics-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-11-22T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 80.3,
+        "peak": 92.4,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 6.66,
+        "total": 8,
+        "utilization": 83.2,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 84.6,
+        "total": 128,
+        "utilization": 66.1,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ005",
+    "resourceId": "gce-prj005-01",
+    "resourceName": "backup-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-11-22T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 31.9,
+        "peak": 46.7,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 3.03,
+        "total": 8,
+        "utilization": 37.9,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 84.2,
+        "total": 128,
+        "utilization": 65.7,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gcs-prj003-data",
+    "resourceName": "analytics-data-bucket",
+    "resourceType": "Cloud Storage Bucket",
+    "region": "asia-south1",
+    "timestamp": "2026-11-22T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 739.0,
+        "total": 1200,
+        "utilization": 61.6,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ002",
+    "resourceId": "gce-prj002-01",
+    "resourceName": "dev-test-vm-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-11-23T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 21.3,
+        "peak": 29.0,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 3.02,
+        "total": 8,
+        "utilization": 37.8,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 49.3,
+        "total": 128,
+        "utilization": 38.5,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gce-prj003-01",
+    "resourceName": "ai-analytics-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-11-23T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 78.6,
+        "peak": 87.8,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 6.32,
+        "total": 8,
+        "utilization": 79.0,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 85.0,
+        "total": 128,
+        "utilization": 66.4,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ005",
+    "resourceId": "gce-prj005-01",
+    "resourceName": "backup-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-11-23T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 24.0,
+        "peak": 34.2,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 3.3,
+        "total": 8,
+        "utilization": 41.2,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 82.8,
+        "total": 128,
+        "utilization": 64.7,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gcs-prj003-data",
+    "resourceName": "analytics-data-bucket",
+    "resourceType": "Cloud Storage Bucket",
+    "region": "asia-south1",
+    "timestamp": "2026-11-23T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 711.5,
+        "total": 1200,
+        "utilization": 59.3,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ002",
+    "resourceId": "gce-prj002-01",
+    "resourceName": "dev-test-vm-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-11-24T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 26.2,
+        "peak": 39.1,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 3.33,
+        "total": 8,
+        "utilization": 41.6,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 51.1,
+        "total": 128,
+        "utilization": 39.9,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gce-prj003-01",
+    "resourceName": "ai-analytics-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-11-24T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 75.3,
+        "peak": 90.9,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 6.7,
+        "total": 8,
+        "utilization": 83.8,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 84.6,
+        "total": 128,
+        "utilization": 66.1,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ005",
+    "resourceId": "gce-prj005-01",
+    "resourceName": "backup-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-11-24T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 15.9,
+        "peak": 29.2,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.89,
+        "total": 8,
+        "utilization": 36.1,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 82.7,
+        "total": 128,
+        "utilization": 64.6,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gcs-prj003-data",
+    "resourceName": "analytics-data-bucket",
+    "resourceType": "Cloud Storage Bucket",
+    "region": "asia-south1",
+    "timestamp": "2026-11-24T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 774.6,
+        "total": 1200,
+        "utilization": 64.5,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ002",
+    "resourceId": "gce-prj002-01",
+    "resourceName": "dev-test-vm-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-11-25T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 17.6,
+        "peak": 26.4,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.89,
+        "total": 8,
+        "utilization": 36.1,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 53.2,
+        "total": 128,
+        "utilization": 41.6,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gce-prj003-01",
+    "resourceName": "ai-analytics-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-11-25T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 76.9,
+        "peak": 91.6,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 6.2,
+        "total": 8,
+        "utilization": 77.5,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 83.4,
+        "total": 128,
+        "utilization": 65.1,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ005",
+    "resourceId": "gce-prj005-01",
+    "resourceName": "backup-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-11-25T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 28.1,
+        "peak": 42.9,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.71,
+        "total": 8,
+        "utilization": 33.9,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 89.8,
+        "total": 128,
+        "utilization": 70.1,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gcs-prj003-data",
+    "resourceName": "analytics-data-bucket",
+    "resourceType": "Cloud Storage Bucket",
+    "region": "asia-south1",
+    "timestamp": "2026-11-25T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 749.8,
+        "total": 1200,
+        "utilization": 62.5,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ002",
+    "resourceId": "gce-prj002-01",
+    "resourceName": "dev-test-vm-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-11-26T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 19.3,
+        "peak": 33.5,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 3.33,
+        "total": 8,
+        "utilization": 41.6,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 49.2,
+        "total": 128,
+        "utilization": 38.4,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gce-prj003-01",
+    "resourceName": "ai-analytics-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-11-26T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 71.1,
+        "peak": 84.9,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 6.79,
+        "total": 8,
+        "utilization": 84.9,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 89.2,
+        "total": 128,
+        "utilization": 69.7,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ005",
+    "resourceId": "gce-prj005-01",
+    "resourceName": "backup-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-11-26T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 23.0,
+        "peak": 35.5,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 3.2,
+        "total": 8,
+        "utilization": 40.0,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 86.7,
+        "total": 128,
+        "utilization": 67.7,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gcs-prj003-data",
+    "resourceName": "analytics-data-bucket",
+    "resourceType": "Cloud Storage Bucket",
+    "region": "asia-south1",
+    "timestamp": "2026-11-26T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 784.0,
+        "total": 1200,
+        "utilization": 65.3,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ002",
+    "resourceId": "gce-prj002-01",
+    "resourceName": "dev-test-vm-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-11-27T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 21.9,
+        "peak": 29.6,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 3.11,
+        "total": 8,
+        "utilization": 38.9,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 50.7,
+        "total": 128,
+        "utilization": 39.6,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gce-prj003-01",
+    "resourceName": "ai-analytics-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-11-27T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 78.6,
+        "peak": 90.9,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 6.41,
+        "total": 8,
+        "utilization": 80.1,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 85.5,
+        "total": 128,
+        "utilization": 66.8,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ005",
+    "resourceId": "gce-prj005-01",
+    "resourceName": "backup-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-11-27T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 24.7,
+        "peak": 31.4,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.86,
+        "total": 8,
+        "utilization": 35.8,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 89.2,
+        "total": 128,
+        "utilization": 69.7,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gcs-prj003-data",
+    "resourceName": "analytics-data-bucket",
+    "resourceType": "Cloud Storage Bucket",
+    "region": "asia-south1",
+    "timestamp": "2026-11-27T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 740.9,
+        "total": 1200,
+        "utilization": 61.7,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ002",
+    "resourceId": "gce-prj002-01",
+    "resourceName": "dev-test-vm-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-11-28T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 12.0,
+        "peak": 29.8,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 3.53,
+        "total": 8,
+        "utilization": 44.1,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 55.1,
+        "total": 128,
+        "utilization": 43.0,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gce-prj003-01",
+    "resourceName": "ai-analytics-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-11-28T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 66.0,
+        "peak": 80.5,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 6.23,
+        "total": 8,
+        "utilization": 77.9,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 83.9,
+        "total": 128,
+        "utilization": 65.5,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ005",
+    "resourceId": "gce-prj005-01",
+    "resourceName": "backup-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-11-28T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 18.2,
+        "peak": 31.4,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 3.08,
+        "total": 8,
+        "utilization": 38.5,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 89.9,
+        "total": 128,
+        "utilization": 70.3,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gcs-prj003-data",
+    "resourceName": "analytics-data-bucket",
+    "resourceType": "Cloud Storage Bucket",
+    "region": "asia-south1",
+    "timestamp": "2026-11-28T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 811.2,
+        "total": 1200,
+        "utilization": 67.6,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ002",
+    "resourceId": "gce-prj002-01",
+    "resourceName": "dev-test-vm-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-11-29T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 21.0,
+        "peak": 32.6,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 3.24,
+        "total": 8,
+        "utilization": 40.5,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 52.4,
+        "total": 128,
+        "utilization": 40.9,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gce-prj003-01",
+    "resourceName": "ai-analytics-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-11-29T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 67.2,
+        "peak": 84.6,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 6.24,
+        "total": 8,
+        "utilization": 78.0,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 89.6,
+        "total": 128,
+        "utilization": 70.0,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ005",
+    "resourceId": "gce-prj005-01",
+    "resourceName": "backup-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-11-29T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 12.3,
+        "peak": 29.7,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 3.3,
+        "total": 8,
+        "utilization": 41.2,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 90.8,
+        "total": 128,
+        "utilization": 70.9,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gcs-prj003-data",
+    "resourceName": "analytics-data-bucket",
+    "resourceType": "Cloud Storage Bucket",
+    "region": "asia-south1",
+    "timestamp": "2026-11-29T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 739.5,
+        "total": 1200,
+        "utilization": 61.6,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ002",
+    "resourceId": "gce-prj002-01",
+    "resourceName": "dev-test-vm-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-11-30T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 17.7,
+        "peak": 33.5,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 3.33,
+        "total": 8,
+        "utilization": 41.6,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 54.0,
+        "total": 128,
+        "utilization": 42.2,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gce-prj003-01",
+    "resourceName": "ai-analytics-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-11-30T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 62.2,
+        "peak": 78.2,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 6.77,
+        "total": 8,
+        "utilization": 84.6,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 88.3,
+        "total": 128,
+        "utilization": 69.0,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ005",
+    "resourceId": "gce-prj005-01",
+    "resourceName": "backup-worker-01",
+    "resourceType": "Compute Engine",
+    "region": "asia-south1",
+    "timestamp": "2026-11-30T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 7.7,
+        "peak": 22.9,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 3.54,
+        "total": 8,
+        "utilization": 44.2,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 88.7,
+        "total": 128,
+        "utilization": 69.3,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "GCP",
+    "projectId": "PRJ003",
+    "resourceId": "gcs-prj003-data",
+    "resourceName": "analytics-data-bucket",
+    "resourceType": "Cloud Storage Bucket",
+    "region": "asia-south1",
+    "timestamp": "2026-11-30T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 801.7,
+        "total": 1200,
+        "utilization": 66.8,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  }
+]

@@ -1,0 +1,6529 @@
+[
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "i-aws-prj001-01",
+    "resourceName": "ecommerce-prod-web-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-01T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 40.4,
+        "peak": 55.0,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.52,
+        "total": 16,
+        "utilization": 15.8,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 119.6,
+        "total": 200,
+        "utilization": 59.8,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ002",
+    "resourceId": "i-aws-prj002-01",
+    "resourceName": "dev-build-runner-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-01T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 16.1,
+        "peak": 29.5,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.18,
+        "total": 8,
+        "utilization": 27.3,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 85.2,
+        "total": 200,
+        "utilization": 42.6,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ005",
+    "resourceId": "i-aws-prj005-01",
+    "resourceName": "backup-coordinator-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-01T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 15.7,
+        "peak": 25.6,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.27,
+        "total": 8,
+        "utilization": 28.4,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 151.6,
+        "total": 200,
+        "utilization": 75.8,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "s3-prj001-assets",
+    "resourceName": "ecommerce-assets-bucket",
+    "resourceType": "S3 Bucket",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-01T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 534.6,
+        "total": 1000,
+        "utilization": 53.5,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "i-aws-prj001-01",
+    "resourceName": "ecommerce-prod-web-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-02T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 45.2,
+        "peak": 58.5,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.34,
+        "total": 16,
+        "utilization": 14.6,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 121.1,
+        "total": 200,
+        "utilization": 60.6,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ002",
+    "resourceId": "i-aws-prj002-01",
+    "resourceName": "dev-build-runner-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-02T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 19.2,
+        "peak": 26.4,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.35,
+        "total": 8,
+        "utilization": 29.4,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 94.3,
+        "total": 200,
+        "utilization": 47.2,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ005",
+    "resourceId": "i-aws-prj005-01",
+    "resourceName": "backup-coordinator-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-02T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 11.8,
+        "peak": 20.3,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.62,
+        "total": 8,
+        "utilization": 32.8,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 144.0,
+        "total": 200,
+        "utilization": 72.0,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "s3-prj001-assets",
+    "resourceName": "ecommerce-assets-bucket",
+    "resourceType": "S3 Bucket",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-02T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 551.9,
+        "total": 1000,
+        "utilization": 55.2,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "i-aws-prj001-01",
+    "resourceName": "ecommerce-prod-web-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-03T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 43.7,
+        "peak": 59.0,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.45,
+        "total": 16,
+        "utilization": 15.3,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 127.4,
+        "total": 200,
+        "utilization": 63.7,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ002",
+    "resourceId": "i-aws-prj002-01",
+    "resourceName": "dev-build-runner-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-03T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 24.7,
+        "peak": 38.6,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.27,
+        "total": 8,
+        "utilization": 28.4,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 94.9,
+        "total": 200,
+        "utilization": 47.4,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ005",
+    "resourceId": "i-aws-prj005-01",
+    "resourceName": "backup-coordinator-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-03T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 9.4,
+        "peak": 24.5,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.55,
+        "total": 8,
+        "utilization": 31.9,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 146.0,
+        "total": 200,
+        "utilization": 73.0,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "s3-prj001-assets",
+    "resourceName": "ecommerce-assets-bucket",
+    "resourceType": "S3 Bucket",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-03T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 613.2,
+        "total": 1000,
+        "utilization": 61.3,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "i-aws-prj001-01",
+    "resourceName": "ecommerce-prod-web-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-04T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 59.5,
+        "peak": 65.4,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.51,
+        "total": 16,
+        "utilization": 15.7,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 125.7,
+        "total": 200,
+        "utilization": 62.9,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ002",
+    "resourceId": "i-aws-prj002-01",
+    "resourceName": "dev-build-runner-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-04T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 26.3,
+        "peak": 38.3,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.65,
+        "total": 8,
+        "utilization": 33.1,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 87.4,
+        "total": 200,
+        "utilization": 43.7,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ005",
+    "resourceId": "i-aws-prj005-01",
+    "resourceName": "backup-coordinator-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-04T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 22.8,
+        "peak": 30.9,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.67,
+        "total": 8,
+        "utilization": 33.4,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 139.1,
+        "total": 200,
+        "utilization": 69.5,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "s3-prj001-assets",
+    "resourceName": "ecommerce-assets-bucket",
+    "resourceType": "S3 Bucket",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-04T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 608.5,
+        "total": 1000,
+        "utilization": 60.8,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "i-aws-prj001-01",
+    "resourceName": "ecommerce-prod-web-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-05T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 52.5,
+        "peak": 66.9,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 3.14,
+        "total": 16,
+        "utilization": 19.6,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 126.1,
+        "total": 200,
+        "utilization": 63.0,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ002",
+    "resourceId": "i-aws-prj002-01",
+    "resourceName": "dev-build-runner-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-05T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 17.5,
+        "peak": 28.0,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.5,
+        "total": 8,
+        "utilization": 31.2,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 91.8,
+        "total": 200,
+        "utilization": 45.9,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ005",
+    "resourceId": "i-aws-prj005-01",
+    "resourceName": "backup-coordinator-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-05T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 10.5,
+        "peak": 19.0,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.33,
+        "total": 8,
+        "utilization": 29.1,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 154.3,
+        "total": 200,
+        "utilization": 77.2,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "s3-prj001-assets",
+    "resourceName": "ecommerce-assets-bucket",
+    "resourceType": "S3 Bucket",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-05T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 601.8,
+        "total": 1000,
+        "utilization": 60.2,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "i-aws-prj001-01",
+    "resourceName": "ecommerce-prod-web-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-06T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 55.9,
+        "peak": 61.7,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 3.42,
+        "total": 16,
+        "utilization": 21.4,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 131.1,
+        "total": 200,
+        "utilization": 65.6,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ002",
+    "resourceId": "i-aws-prj002-01",
+    "resourceName": "dev-build-runner-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-06T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 17.6,
+        "peak": 25.7,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.87,
+        "total": 8,
+        "utilization": 35.9,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 96.0,
+        "total": 200,
+        "utilization": 48.0,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ005",
+    "resourceId": "i-aws-prj005-01",
+    "resourceName": "backup-coordinator-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-06T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 22.7,
+        "peak": 40.7,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.13,
+        "total": 8,
+        "utilization": 26.6,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 146.5,
+        "total": 200,
+        "utilization": 73.2,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "s3-prj001-assets",
+    "resourceName": "ecommerce-assets-bucket",
+    "resourceType": "S3 Bucket",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-06T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 617.9,
+        "total": 1000,
+        "utilization": 61.8,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "i-aws-prj001-01",
+    "resourceName": "ecommerce-prod-web-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-07T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 58.8,
+        "peak": 72.3,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 3.6,
+        "total": 16,
+        "utilization": 22.5,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 135.5,
+        "total": 200,
+        "utilization": 67.8,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ002",
+    "resourceId": "i-aws-prj002-01",
+    "resourceName": "dev-build-runner-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-07T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 17.4,
+        "peak": 26.0,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.52,
+        "total": 8,
+        "utilization": 31.5,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 94.6,
+        "total": 200,
+        "utilization": 47.3,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ005",
+    "resourceId": "i-aws-prj005-01",
+    "resourceName": "backup-coordinator-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-07T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 20.4,
+        "peak": 26.4,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.45,
+        "total": 8,
+        "utilization": 30.6,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 139.9,
+        "total": 200,
+        "utilization": 69.9,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "s3-prj001-assets",
+    "resourceName": "ecommerce-assets-bucket",
+    "resourceType": "S3 Bucket",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-07T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 542.7,
+        "total": 1000,
+        "utilization": 54.3,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "i-aws-prj001-01",
+    "resourceName": "ecommerce-prod-web-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-08T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 62.0,
+        "peak": 70.3,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 4.13,
+        "total": 16,
+        "utilization": 25.8,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 123.6,
+        "total": 200,
+        "utilization": 61.8,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ002",
+    "resourceId": "i-aws-prj002-01",
+    "resourceName": "dev-build-runner-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-08T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 31.2,
+        "peak": 46.7,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 3.16,
+        "total": 8,
+        "utilization": 39.5,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 101.8,
+        "total": 200,
+        "utilization": 50.9,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ005",
+    "resourceId": "i-aws-prj005-01",
+    "resourceName": "backup-coordinator-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-08T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 17.2,
+        "peak": 22.5,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.78,
+        "total": 8,
+        "utilization": 34.8,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 143.9,
+        "total": 200,
+        "utilization": 71.9,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "s3-prj001-assets",
+    "resourceName": "ecommerce-assets-bucket",
+    "resourceType": "S3 Bucket",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-08T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 570.0,
+        "total": 1000,
+        "utilization": 57.0,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "i-aws-prj001-01",
+    "resourceName": "ecommerce-prod-web-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-09T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 50.6,
+        "peak": 68.1,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 4.31,
+        "total": 16,
+        "utilization": 26.9,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 123.5,
+        "total": 200,
+        "utilization": 61.8,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ002",
+    "resourceId": "i-aws-prj002-01",
+    "resourceName": "dev-build-runner-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-09T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 24.9,
+        "peak": 33.2,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.8,
+        "total": 8,
+        "utilization": 35.0,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 95.9,
+        "total": 200,
+        "utilization": 47.9,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ005",
+    "resourceId": "i-aws-prj005-01",
+    "resourceName": "backup-coordinator-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-09T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 19.3,
+        "peak": 25.9,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.5,
+        "total": 8,
+        "utilization": 31.2,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 145.4,
+        "total": 200,
+        "utilization": 72.7,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "s3-prj001-assets",
+    "resourceName": "ecommerce-assets-bucket",
+    "resourceType": "S3 Bucket",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-09T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 584.8,
+        "total": 1000,
+        "utilization": 58.5,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "i-aws-prj001-01",
+    "resourceName": "ecommerce-prod-web-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-10T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 58.3,
+        "peak": 69.0,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 3.85,
+        "total": 16,
+        "utilization": 24.1,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 128.5,
+        "total": 200,
+        "utilization": 64.2,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ002",
+    "resourceId": "i-aws-prj002-01",
+    "resourceName": "dev-build-runner-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-10T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 25.2,
+        "peak": 40.9,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 3.03,
+        "total": 8,
+        "utilization": 37.9,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 92.4,
+        "total": 200,
+        "utilization": 46.2,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ005",
+    "resourceId": "i-aws-prj005-01",
+    "resourceName": "backup-coordinator-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-10T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 13.1,
+        "peak": 19.5,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.8,
+        "total": 8,
+        "utilization": 35.0,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 153.4,
+        "total": 200,
+        "utilization": 76.7,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "s3-prj001-assets",
+    "resourceName": "ecommerce-assets-bucket",
+    "resourceType": "S3 Bucket",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-10T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 614.8,
+        "total": 1000,
+        "utilization": 61.5,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "i-aws-prj001-01",
+    "resourceName": "ecommerce-prod-web-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-11T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 64.8,
+        "peak": 81.4,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 3.79,
+        "total": 16,
+        "utilization": 23.7,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 136.6,
+        "total": 200,
+        "utilization": 68.3,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ002",
+    "resourceId": "i-aws-prj002-01",
+    "resourceName": "dev-build-runner-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-11T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 28.9,
+        "peak": 37.1,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.92,
+        "total": 8,
+        "utilization": 36.5,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 91.5,
+        "total": 200,
+        "utilization": 45.8,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ005",
+    "resourceId": "i-aws-prj005-01",
+    "resourceName": "backup-coordinator-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-11T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 21.6,
+        "peak": 32.1,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.55,
+        "total": 8,
+        "utilization": 31.9,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 144.7,
+        "total": 200,
+        "utilization": 72.3,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "s3-prj001-assets",
+    "resourceName": "ecommerce-assets-bucket",
+    "resourceType": "S3 Bucket",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-11T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 530.6,
+        "total": 1000,
+        "utilization": 53.1,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "i-aws-prj001-01",
+    "resourceName": "ecommerce-prod-web-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-12T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 63.9,
+        "peak": 76.0,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 3.54,
+        "total": 16,
+        "utilization": 22.1,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 133.6,
+        "total": 200,
+        "utilization": 66.8,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ002",
+    "resourceId": "i-aws-prj002-01",
+    "resourceName": "dev-build-runner-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-12T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 27.6,
+        "peak": 38.6,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.88,
+        "total": 8,
+        "utilization": 36.0,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 90.3,
+        "total": 200,
+        "utilization": 45.1,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ005",
+    "resourceId": "i-aws-prj005-01",
+    "resourceName": "backup-coordinator-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-12T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 26.0,
+        "peak": 31.3,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.43,
+        "total": 8,
+        "utilization": 30.4,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 142.9,
+        "total": 200,
+        "utilization": 71.5,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "s3-prj001-assets",
+    "resourceName": "ecommerce-assets-bucket",
+    "resourceType": "S3 Bucket",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-12T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 605.4,
+        "total": 1000,
+        "utilization": 60.5,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "i-aws-prj001-01",
+    "resourceName": "ecommerce-prod-web-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-13T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 50.6,
+        "peak": 63.0,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 3.08,
+        "total": 16,
+        "utilization": 19.2,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 132.5,
+        "total": 200,
+        "utilization": 66.3,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ002",
+    "resourceId": "i-aws-prj002-01",
+    "resourceName": "dev-build-runner-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-13T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 18.0,
+        "peak": 24.4,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 3.21,
+        "total": 8,
+        "utilization": 40.1,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 103.3,
+        "total": 200,
+        "utilization": 51.6,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ005",
+    "resourceId": "i-aws-prj005-01",
+    "resourceName": "backup-coordinator-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-13T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 17.7,
+        "peak": 29.3,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.58,
+        "total": 8,
+        "utilization": 32.2,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 147.8,
+        "total": 200,
+        "utilization": 73.9,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "s3-prj001-assets",
+    "resourceName": "ecommerce-assets-bucket",
+    "resourceType": "S3 Bucket",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-13T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 612.9,
+        "total": 1000,
+        "utilization": 61.3,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "i-aws-prj001-01",
+    "resourceName": "ecommerce-prod-web-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-14T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 62.9,
+        "peak": 74.9,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 3.31,
+        "total": 16,
+        "utilization": 20.7,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 134.9,
+        "total": 200,
+        "utilization": 67.4,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ002",
+    "resourceId": "i-aws-prj002-01",
+    "resourceName": "dev-build-runner-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-14T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 16.8,
+        "peak": 27.9,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 3.26,
+        "total": 8,
+        "utilization": 40.8,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 91.9,
+        "total": 200,
+        "utilization": 45.9,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ005",
+    "resourceId": "i-aws-prj005-01",
+    "resourceName": "backup-coordinator-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-14T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 23.6,
+        "peak": 35.0,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.79,
+        "total": 8,
+        "utilization": 34.9,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 152.3,
+        "total": 200,
+        "utilization": 76.1,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "s3-prj001-assets",
+    "resourceName": "ecommerce-assets-bucket",
+    "resourceType": "S3 Bucket",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-14T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 577.3,
+        "total": 1000,
+        "utilization": 57.7,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "i-aws-prj001-01",
+    "resourceName": "ecommerce-prod-web-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-15T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 51.8,
+        "peak": 60.1,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 3.99,
+        "total": 16,
+        "utilization": 24.9,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 126.3,
+        "total": 200,
+        "utilization": 63.2,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ002",
+    "resourceId": "i-aws-prj002-01",
+    "resourceName": "dev-build-runner-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-15T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 18.0,
+        "peak": 35.7,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.94,
+        "total": 8,
+        "utilization": 36.8,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 99.6,
+        "total": 200,
+        "utilization": 49.8,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ005",
+    "resourceId": "i-aws-prj005-01",
+    "resourceName": "backup-coordinator-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-15T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 19.7,
+        "peak": 27.1,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.61,
+        "total": 8,
+        "utilization": 32.6,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 149.0,
+        "total": 200,
+        "utilization": 74.5,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "s3-prj001-assets",
+    "resourceName": "ecommerce-assets-bucket",
+    "resourceType": "S3 Bucket",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-15T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 592.9,
+        "total": 1000,
+        "utilization": 59.3,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "i-aws-prj001-01",
+    "resourceName": "ecommerce-prod-web-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-16T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 50.2,
+        "peak": 65.2,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 4.43,
+        "total": 16,
+        "utilization": 27.7,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 123.9,
+        "total": 200,
+        "utilization": 61.9,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ002",
+    "resourceId": "i-aws-prj002-01",
+    "resourceName": "dev-build-runner-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-16T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 27.1,
+        "peak": 40.2,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 3.33,
+        "total": 8,
+        "utilization": 41.6,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 92.9,
+        "total": 200,
+        "utilization": 46.4,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ005",
+    "resourceId": "i-aws-prj005-01",
+    "resourceName": "backup-coordinator-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-16T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 16.7,
+        "peak": 31.9,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.77,
+        "total": 8,
+        "utilization": 34.6,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 156.8,
+        "total": 200,
+        "utilization": 78.4,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "s3-prj001-assets",
+    "resourceName": "ecommerce-assets-bucket",
+    "resourceType": "S3 Bucket",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-16T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 620.8,
+        "total": 1000,
+        "utilization": 62.1,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "i-aws-prj001-01",
+    "resourceName": "ecommerce-prod-web-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-17T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 49.0,
+        "peak": 57.8,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 4.01,
+        "total": 16,
+        "utilization": 25.1,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 131.0,
+        "total": 200,
+        "utilization": 65.5,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ002",
+    "resourceId": "i-aws-prj002-01",
+    "resourceName": "dev-build-runner-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-17T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 13.4,
+        "peak": 22.6,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.56,
+        "total": 8,
+        "utilization": 32.0,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 94.8,
+        "total": 200,
+        "utilization": 47.4,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ005",
+    "resourceId": "i-aws-prj005-01",
+    "resourceName": "backup-coordinator-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-17T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 18.3,
+        "peak": 27.8,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.6,
+        "total": 8,
+        "utilization": 32.5,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 143.3,
+        "total": 200,
+        "utilization": 71.7,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "s3-prj001-assets",
+    "resourceName": "ecommerce-assets-bucket",
+    "resourceType": "S3 Bucket",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-17T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 624.5,
+        "total": 1000,
+        "utilization": 62.5,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "i-aws-prj001-01",
+    "resourceName": "ecommerce-prod-web-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-18T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 47.8,
+        "peak": 58.0,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 3.28,
+        "total": 16,
+        "utilization": 20.5,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 137.2,
+        "total": 200,
+        "utilization": 68.6,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ002",
+    "resourceId": "i-aws-prj002-01",
+    "resourceName": "dev-build-runner-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-18T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 16.5,
+        "peak": 31.4,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 3.11,
+        "total": 8,
+        "utilization": 38.9,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 97.7,
+        "total": 200,
+        "utilization": 48.9,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ005",
+    "resourceId": "i-aws-prj005-01",
+    "resourceName": "backup-coordinator-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-18T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 8.6,
+        "peak": 22.9,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.85,
+        "total": 8,
+        "utilization": 35.6,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 149.7,
+        "total": 200,
+        "utilization": 74.8,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "s3-prj001-assets",
+    "resourceName": "ecommerce-assets-bucket",
+    "resourceType": "S3 Bucket",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-18T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 568.4,
+        "total": 1000,
+        "utilization": 56.8,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "i-aws-prj001-01",
+    "resourceName": "ecommerce-prod-web-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-19T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 55.1,
+        "peak": 65.5,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 3.14,
+        "total": 16,
+        "utilization": 19.6,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 134.1,
+        "total": 200,
+        "utilization": 67.0,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ002",
+    "resourceId": "i-aws-prj002-01",
+    "resourceName": "dev-build-runner-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-19T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 25.3,
+        "peak": 37.3,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.86,
+        "total": 8,
+        "utilization": 35.8,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 89.8,
+        "total": 200,
+        "utilization": 44.9,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ005",
+    "resourceId": "i-aws-prj005-01",
+    "resourceName": "backup-coordinator-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-19T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 18.4,
+        "peak": 23.9,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.94,
+        "total": 8,
+        "utilization": 36.8,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 149.4,
+        "total": 200,
+        "utilization": 74.7,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "s3-prj001-assets",
+    "resourceName": "ecommerce-assets-bucket",
+    "resourceType": "S3 Bucket",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-19T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 575.7,
+        "total": 1000,
+        "utilization": 57.6,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "i-aws-prj001-01",
+    "resourceName": "ecommerce-prod-web-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-20T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 42.2,
+        "peak": 51.6,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 3.39,
+        "total": 16,
+        "utilization": 21.2,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 136.7,
+        "total": 200,
+        "utilization": 68.3,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ002",
+    "resourceId": "i-aws-prj002-01",
+    "resourceName": "dev-build-runner-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-20T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 12.8,
+        "peak": 29.2,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 3.01,
+        "total": 8,
+        "utilization": 37.6,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 99.3,
+        "total": 200,
+        "utilization": 49.6,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ005",
+    "resourceId": "i-aws-prj005-01",
+    "resourceName": "backup-coordinator-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-20T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 9.8,
+        "peak": 22.1,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.23,
+        "total": 8,
+        "utilization": 27.9,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 149.6,
+        "total": 200,
+        "utilization": 74.8,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "s3-prj001-assets",
+    "resourceName": "ecommerce-assets-bucket",
+    "resourceType": "S3 Bucket",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-20T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 621.3,
+        "total": 1000,
+        "utilization": 62.1,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "i-aws-prj001-01",
+    "resourceName": "ecommerce-prod-web-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-21T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 42.4,
+        "peak": 59.1,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.57,
+        "total": 16,
+        "utilization": 16.1,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 133.6,
+        "total": 200,
+        "utilization": 66.8,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ002",
+    "resourceId": "i-aws-prj002-01",
+    "resourceName": "dev-build-runner-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-21T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 13.1,
+        "peak": 20.7,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.6,
+        "total": 8,
+        "utilization": 32.5,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 100.3,
+        "total": 200,
+        "utilization": 50.1,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ005",
+    "resourceId": "i-aws-prj005-01",
+    "resourceName": "backup-coordinator-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-21T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 16.8,
+        "peak": 29.6,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.31,
+        "total": 8,
+        "utilization": 28.9,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 153.6,
+        "total": 200,
+        "utilization": 76.8,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "s3-prj001-assets",
+    "resourceName": "ecommerce-assets-bucket",
+    "resourceType": "S3 Bucket",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-21T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 613.8,
+        "total": 1000,
+        "utilization": 61.4,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "i-aws-prj001-01",
+    "resourceName": "ecommerce-prod-web-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-22T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 41.8,
+        "peak": 56.3,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 3.18,
+        "total": 16,
+        "utilization": 19.9,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 129.6,
+        "total": 200,
+        "utilization": 64.8,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ002",
+    "resourceId": "i-aws-prj002-01",
+    "resourceName": "dev-build-runner-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-22T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 20.4,
+        "peak": 36.2,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.78,
+        "total": 8,
+        "utilization": 34.8,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 101.0,
+        "total": 200,
+        "utilization": 50.5,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ005",
+    "resourceId": "i-aws-prj005-01",
+    "resourceName": "backup-coordinator-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-22T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 13.5,
+        "peak": 24.4,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.05,
+        "total": 8,
+        "utilization": 25.6,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 148.9,
+        "total": 200,
+        "utilization": 74.5,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "s3-prj001-assets",
+    "resourceName": "ecommerce-assets-bucket",
+    "resourceType": "S3 Bucket",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-22T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 553.4,
+        "total": 1000,
+        "utilization": 55.3,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "i-aws-prj001-01",
+    "resourceName": "ecommerce-prod-web-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-23T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 50.1,
+        "peak": 65.8,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.74,
+        "total": 16,
+        "utilization": 17.1,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 120.9,
+        "total": 200,
+        "utilization": 60.4,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ002",
+    "resourceId": "i-aws-prj002-01",
+    "resourceName": "dev-build-runner-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-23T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 11.4,
+        "peak": 18.1,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.39,
+        "total": 8,
+        "utilization": 29.9,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 100.0,
+        "total": 200,
+        "utilization": 50.0,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ005",
+    "resourceId": "i-aws-prj005-01",
+    "resourceName": "backup-coordinator-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-23T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 13.2,
+        "peak": 25.3,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.07,
+        "total": 8,
+        "utilization": 25.9,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 150.8,
+        "total": 200,
+        "utilization": 75.4,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "s3-prj001-assets",
+    "resourceName": "ecommerce-assets-bucket",
+    "resourceType": "S3 Bucket",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-23T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 575.5,
+        "total": 1000,
+        "utilization": 57.5,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "i-aws-prj001-01",
+    "resourceName": "ecommerce-prod-web-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-24T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 34.6,
+        "peak": 41.2,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 3.55,
+        "total": 16,
+        "utilization": 22.2,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 123.2,
+        "total": 200,
+        "utilization": 61.6,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ002",
+    "resourceId": "i-aws-prj002-01",
+    "resourceName": "dev-build-runner-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-24T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 7.5,
+        "peak": 12.6,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.38,
+        "total": 8,
+        "utilization": 29.8,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 99.7,
+        "total": 200,
+        "utilization": 49.9,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ005",
+    "resourceId": "i-aws-prj005-01",
+    "resourceName": "backup-coordinator-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-24T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 5.9,
+        "peak": 12.3,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.57,
+        "total": 8,
+        "utilization": 32.1,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 147.5,
+        "total": 200,
+        "utilization": 73.8,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "s3-prj001-assets",
+    "resourceName": "ecommerce-assets-bucket",
+    "resourceType": "S3 Bucket",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-24T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 575.8,
+        "total": 1000,
+        "utilization": 57.6,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "i-aws-prj001-01",
+    "resourceName": "ecommerce-prod-web-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-25T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 39.6,
+        "peak": 56.4,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 3.29,
+        "total": 16,
+        "utilization": 20.6,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 126.6,
+        "total": 200,
+        "utilization": 63.3,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ002",
+    "resourceId": "i-aws-prj002-01",
+    "resourceName": "dev-build-runner-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-25T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 10.0,
+        "peak": 21.9,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.48,
+        "total": 8,
+        "utilization": 31.0,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 100.7,
+        "total": 200,
+        "utilization": 50.3,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ005",
+    "resourceId": "i-aws-prj005-01",
+    "resourceName": "backup-coordinator-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-25T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 7.8,
+        "peak": 24.8,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.2,
+        "total": 8,
+        "utilization": 27.5,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 141.2,
+        "total": 200,
+        "utilization": 70.6,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "s3-prj001-assets",
+    "resourceName": "ecommerce-assets-bucket",
+    "resourceType": "S3 Bucket",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-25T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 585.6,
+        "total": 1000,
+        "utilization": 58.6,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "i-aws-prj001-01",
+    "resourceName": "ecommerce-prod-web-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-26T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 34.3,
+        "peak": 49.0,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.66,
+        "total": 16,
+        "utilization": 16.6,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 128.8,
+        "total": 200,
+        "utilization": 64.4,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ002",
+    "resourceId": "i-aws-prj002-01",
+    "resourceName": "dev-build-runner-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-26T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 3.7,
+        "peak": 10.1,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.69,
+        "total": 8,
+        "utilization": 33.6,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 87.7,
+        "total": 200,
+        "utilization": 43.9,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ005",
+    "resourceId": "i-aws-prj005-01",
+    "resourceName": "backup-coordinator-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-26T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 1.3,
+        "peak": 17.6,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.12,
+        "total": 8,
+        "utilization": 26.5,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 138.2,
+        "total": 200,
+        "utilization": 69.1,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "s3-prj001-assets",
+    "resourceName": "ecommerce-assets-bucket",
+    "resourceType": "S3 Bucket",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-26T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 551.5,
+        "total": 1000,
+        "utilization": 55.2,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "i-aws-prj001-01",
+    "resourceName": "ecommerce-prod-web-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-27T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 43.2,
+        "peak": 49.3,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 3.24,
+        "total": 16,
+        "utilization": 20.2,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 126.6,
+        "total": 200,
+        "utilization": 63.3,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ002",
+    "resourceId": "i-aws-prj002-01",
+    "resourceName": "dev-build-runner-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-27T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 7.4,
+        "peak": 22.2,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.47,
+        "total": 8,
+        "utilization": 30.9,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 87.9,
+        "total": 200,
+        "utilization": 43.9,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ005",
+    "resourceId": "i-aws-prj005-01",
+    "resourceName": "backup-coordinator-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-27T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 7.6,
+        "peak": 21.7,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 1.94,
+        "total": 8,
+        "utilization": 24.2,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 143.6,
+        "total": 200,
+        "utilization": 71.8,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "s3-prj001-assets",
+    "resourceName": "ecommerce-assets-bucket",
+    "resourceType": "S3 Bucket",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-27T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 531.9,
+        "total": 1000,
+        "utilization": 53.2,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "i-aws-prj001-01",
+    "resourceName": "ecommerce-prod-web-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-28T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 40.4,
+        "peak": 46.9,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 3.03,
+        "total": 16,
+        "utilization": 18.9,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 123.5,
+        "total": 200,
+        "utilization": 61.8,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ002",
+    "resourceId": "i-aws-prj002-01",
+    "resourceName": "dev-build-runner-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-28T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 1,
+        "peak": 13.7,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.74,
+        "total": 8,
+        "utilization": 34.2,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 86.7,
+        "total": 200,
+        "utilization": 43.4,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ005",
+    "resourceId": "i-aws-prj005-01",
+    "resourceName": "backup-coordinator-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-28T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 1,
+        "peak": 14.5,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.23,
+        "total": 8,
+        "utilization": 27.9,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 149.0,
+        "total": 200,
+        "utilization": 74.5,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "s3-prj001-assets",
+    "resourceName": "ecommerce-assets-bucket",
+    "resourceType": "S3 Bucket",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-28T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 622.4,
+        "total": 1000,
+        "utilization": 62.2,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "i-aws-prj001-01",
+    "resourceName": "ecommerce-prod-web-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-29T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 44.8,
+        "peak": 50.7,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.8,
+        "total": 16,
+        "utilization": 17.5,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 118.6,
+        "total": 200,
+        "utilization": 59.3,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ002",
+    "resourceId": "i-aws-prj002-01",
+    "resourceName": "dev-build-runner-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-29T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 6.2,
+        "peak": 12.2,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.07,
+        "total": 8,
+        "utilization": 25.9,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 95.5,
+        "total": 200,
+        "utilization": 47.7,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ005",
+    "resourceId": "i-aws-prj005-01",
+    "resourceName": "backup-coordinator-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-29T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 9.4,
+        "peak": 21.0,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 1.97,
+        "total": 8,
+        "utilization": 24.6,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 147.6,
+        "total": 200,
+        "utilization": 73.8,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "s3-prj001-assets",
+    "resourceName": "ecommerce-assets-bucket",
+    "resourceType": "S3 Bucket",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-29T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 567.3,
+        "total": 1000,
+        "utilization": 56.7,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "i-aws-prj001-01",
+    "resourceName": "ecommerce-prod-web-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-30T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 40.6,
+        "peak": 46.5,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.97,
+        "total": 16,
+        "utilization": 18.6,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 125.9,
+        "total": 200,
+        "utilization": 62.9,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ002",
+    "resourceId": "i-aws-prj002-01",
+    "resourceName": "dev-build-runner-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-30T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 13.0,
+        "peak": 19.9,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.24,
+        "total": 8,
+        "utilization": 28.0,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 90.8,
+        "total": 200,
+        "utilization": 45.4,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ005",
+    "resourceId": "i-aws-prj005-01",
+    "resourceName": "backup-coordinator-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-30T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 1.8,
+        "peak": 9.2,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 1.94,
+        "total": 8,
+        "utilization": 24.2,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 141.3,
+        "total": 200,
+        "utilization": 70.7,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "s3-prj001-assets",
+    "resourceName": "ecommerce-assets-bucket",
+    "resourceType": "S3 Bucket",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-30T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 614.4,
+        "total": 1000,
+        "utilization": 61.4,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "i-aws-prj001-01",
+    "resourceName": "ecommerce-prod-web-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-31T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 45.5,
+        "peak": 60.5,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 1.68,
+        "total": 16,
+        "utilization": 10.5,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 120.2,
+        "total": 200,
+        "utilization": 60.1,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ002",
+    "resourceId": "i-aws-prj002-01",
+    "resourceName": "dev-build-runner-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-31T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 2.0,
+        "peak": 15.8,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.28,
+        "total": 8,
+        "utilization": 28.5,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 87.4,
+        "total": 200,
+        "utilization": 43.7,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ005",
+    "resourceId": "i-aws-prj005-01",
+    "resourceName": "backup-coordinator-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-31T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 3.8,
+        "peak": 19.2,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.38,
+        "total": 8,
+        "utilization": 29.8,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 147.9,
+        "total": 200,
+        "utilization": 74.0,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "s3-prj001-assets",
+    "resourceName": "ecommerce-assets-bucket",
+    "resourceType": "S3 Bucket",
+    "region": "ap-south-1",
+    "timestamp": "2026-10-31T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 614.6,
+        "total": 1000,
+        "utilization": 61.5,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "i-aws-prj001-01",
+    "resourceName": "ecommerce-prod-web-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-01T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 36.3,
+        "peak": 47.0,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.99,
+        "total": 16,
+        "utilization": 18.7,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 116.6,
+        "total": 200,
+        "utilization": 58.3,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ002",
+    "resourceId": "i-aws-prj002-01",
+    "resourceName": "dev-build-runner-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-01T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 7.9,
+        "peak": 17.8,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.08,
+        "total": 8,
+        "utilization": 26.0,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 96.1,
+        "total": 200,
+        "utilization": 48.1,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ005",
+    "resourceId": "i-aws-prj005-01",
+    "resourceName": "backup-coordinator-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-01T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 4.7,
+        "peak": 11.1,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.15,
+        "total": 8,
+        "utilization": 26.9,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 142.7,
+        "total": 200,
+        "utilization": 71.3,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "s3-prj001-assets",
+    "resourceName": "ecommerce-assets-bucket",
+    "resourceType": "S3 Bucket",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-01T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 541.1,
+        "total": 1000,
+        "utilization": 54.1,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "i-aws-prj001-01",
+    "resourceName": "ecommerce-prod-web-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-02T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 40.9,
+        "peak": 51.5,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 1.86,
+        "total": 16,
+        "utilization": 11.6,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 115.9,
+        "total": 200,
+        "utilization": 57.9,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ002",
+    "resourceId": "i-aws-prj002-01",
+    "resourceName": "dev-build-runner-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-02T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 1.8,
+        "peak": 19.6,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.28,
+        "total": 8,
+        "utilization": 28.5,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 87.7,
+        "total": 200,
+        "utilization": 43.9,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ005",
+    "resourceId": "i-aws-prj005-01",
+    "resourceName": "backup-coordinator-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-02T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 9.7,
+        "peak": 20.7,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 1.68,
+        "total": 8,
+        "utilization": 21.0,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 146.1,
+        "total": 200,
+        "utilization": 73.0,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "s3-prj001-assets",
+    "resourceName": "ecommerce-assets-bucket",
+    "resourceType": "S3 Bucket",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-02T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 559.3,
+        "total": 1000,
+        "utilization": 55.9,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "i-aws-prj001-01",
+    "resourceName": "ecommerce-prod-web-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-03T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 48.6,
+        "peak": 60.6,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.24,
+        "total": 16,
+        "utilization": 14.0,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 128.8,
+        "total": 200,
+        "utilization": 64.4,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ002",
+    "resourceId": "i-aws-prj002-01",
+    "resourceName": "dev-build-runner-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-03T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 7.0,
+        "peak": 23.5,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 1.93,
+        "total": 8,
+        "utilization": 24.1,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 84.9,
+        "total": 200,
+        "utilization": 42.4,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ005",
+    "resourceId": "i-aws-prj005-01",
+    "resourceName": "backup-coordinator-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-03T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 8.2,
+        "peak": 18.8,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 1.75,
+        "total": 8,
+        "utilization": 21.9,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 142.6,
+        "total": 200,
+        "utilization": 71.3,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "s3-prj001-assets",
+    "resourceName": "ecommerce-assets-bucket",
+    "resourceType": "S3 Bucket",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-03T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 557.5,
+        "total": 1000,
+        "utilization": 55.7,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "i-aws-prj001-01",
+    "resourceName": "ecommerce-prod-web-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-04T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 45.0,
+        "peak": 58.8,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 1.95,
+        "total": 16,
+        "utilization": 12.2,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 125.3,
+        "total": 200,
+        "utilization": 62.6,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ002",
+    "resourceId": "i-aws-prj002-01",
+    "resourceName": "dev-build-runner-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-04T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 15.3,
+        "peak": 27.6,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.1,
+        "total": 8,
+        "utilization": 26.2,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 84.6,
+        "total": 200,
+        "utilization": 42.3,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ005",
+    "resourceId": "i-aws-prj005-01",
+    "resourceName": "backup-coordinator-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-04T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 3.0,
+        "peak": 11.7,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 1.84,
+        "total": 8,
+        "utilization": 23.0,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 148.4,
+        "total": 200,
+        "utilization": 74.2,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "s3-prj001-assets",
+    "resourceName": "ecommerce-assets-bucket",
+    "resourceType": "S3 Bucket",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-04T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 574.5,
+        "total": 1000,
+        "utilization": 57.5,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "i-aws-prj001-01",
+    "resourceName": "ecommerce-prod-web-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-05T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 41.2,
+        "peak": 53.2,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 1.88,
+        "total": 16,
+        "utilization": 11.8,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 113.0,
+        "total": 200,
+        "utilization": 56.5,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ002",
+    "resourceId": "i-aws-prj002-01",
+    "resourceName": "dev-build-runner-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-05T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 12.2,
+        "peak": 19.0,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 1.88,
+        "total": 8,
+        "utilization": 23.5,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 81.1,
+        "total": 200,
+        "utilization": 40.6,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ005",
+    "resourceId": "i-aws-prj005-01",
+    "resourceName": "backup-coordinator-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-05T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 10.4,
+        "peak": 19.8,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 1.82,
+        "total": 8,
+        "utilization": 22.8,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 142.8,
+        "total": 200,
+        "utilization": 71.4,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "s3-prj001-assets",
+    "resourceName": "ecommerce-assets-bucket",
+    "resourceType": "S3 Bucket",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-05T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 621.1,
+        "total": 1000,
+        "utilization": 62.1,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "i-aws-prj001-01",
+    "resourceName": "ecommerce-prod-web-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-06T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 40.1,
+        "peak": 49.6,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 1.81,
+        "total": 16,
+        "utilization": 11.3,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 122.8,
+        "total": 200,
+        "utilization": 61.4,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ002",
+    "resourceId": "i-aws-prj002-01",
+    "resourceName": "dev-build-runner-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-06T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 7.5,
+        "peak": 19.0,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.01,
+        "total": 8,
+        "utilization": 25.1,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 86.0,
+        "total": 200,
+        "utilization": 43.0,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ005",
+    "resourceId": "i-aws-prj005-01",
+    "resourceName": "backup-coordinator-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-06T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 11.7,
+        "peak": 20.5,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 1.85,
+        "total": 8,
+        "utilization": 23.1,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 141.5,
+        "total": 200,
+        "utilization": 70.7,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "s3-prj001-assets",
+    "resourceName": "ecommerce-assets-bucket",
+    "resourceType": "S3 Bucket",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-06T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 536.0,
+        "total": 1000,
+        "utilization": 53.6,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "i-aws-prj001-01",
+    "resourceName": "ecommerce-prod-web-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-07T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 48.7,
+        "peak": 63.2,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 1.78,
+        "total": 16,
+        "utilization": 11.1,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 122.5,
+        "total": 200,
+        "utilization": 61.3,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ002",
+    "resourceId": "i-aws-prj002-01",
+    "resourceName": "dev-build-runner-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-07T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 14.4,
+        "peak": 20.7,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 1.98,
+        "total": 8,
+        "utilization": 24.8,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 81.0,
+        "total": 200,
+        "utilization": 40.5,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ005",
+    "resourceId": "i-aws-prj005-01",
+    "resourceName": "backup-coordinator-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-07T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 11.0,
+        "peak": 20.6,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.21,
+        "total": 8,
+        "utilization": 27.6,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 134.5,
+        "total": 200,
+        "utilization": 67.2,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "s3-prj001-assets",
+    "resourceName": "ecommerce-assets-bucket",
+    "resourceType": "S3 Bucket",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-07T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 614.7,
+        "total": 1000,
+        "utilization": 61.5,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "i-aws-prj001-01",
+    "resourceName": "ecommerce-prod-web-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-08T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 52.7,
+        "peak": 65.1,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 1.87,
+        "total": 16,
+        "utilization": 11.7,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 117.1,
+        "total": 200,
+        "utilization": 58.6,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ002",
+    "resourceId": "i-aws-prj002-01",
+    "resourceName": "dev-build-runner-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-08T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 24.3,
+        "peak": 42.0,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.3,
+        "total": 8,
+        "utilization": 28.7,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 78.6,
+        "total": 200,
+        "utilization": 39.3,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ005",
+    "resourceId": "i-aws-prj005-01",
+    "resourceName": "backup-coordinator-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-08T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 14.3,
+        "peak": 28.9,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 1.57,
+        "total": 8,
+        "utilization": 19.6,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 146.6,
+        "total": 200,
+        "utilization": 73.3,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "s3-prj001-assets",
+    "resourceName": "ecommerce-assets-bucket",
+    "resourceType": "S3 Bucket",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-08T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 611.6,
+        "total": 1000,
+        "utilization": 61.2,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "i-aws-prj001-01",
+    "resourceName": "ecommerce-prod-web-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-09T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 51.3,
+        "peak": 65.2,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.57,
+        "total": 16,
+        "utilization": 16.1,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 122.0,
+        "total": 200,
+        "utilization": 61.0,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ002",
+    "resourceId": "i-aws-prj002-01",
+    "resourceName": "dev-build-runner-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-09T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 21.5,
+        "peak": 34.7,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.23,
+        "total": 8,
+        "utilization": 27.9,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 79.2,
+        "total": 200,
+        "utilization": 39.6,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ005",
+    "resourceId": "i-aws-prj005-01",
+    "resourceName": "backup-coordinator-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-09T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 6.9,
+        "peak": 16.2,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 1.56,
+        "total": 8,
+        "utilization": 19.5,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 133.7,
+        "total": 200,
+        "utilization": 66.9,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "s3-prj001-assets",
+    "resourceName": "ecommerce-assets-bucket",
+    "resourceType": "S3 Bucket",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-09T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 565.4,
+        "total": 1000,
+        "utilization": 56.5,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "i-aws-prj001-01",
+    "resourceName": "ecommerce-prod-web-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-10T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 54.5,
+        "peak": 62.7,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.29,
+        "total": 16,
+        "utilization": 14.3,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 113.3,
+        "total": 200,
+        "utilization": 56.6,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ002",
+    "resourceId": "i-aws-prj002-01",
+    "resourceName": "dev-build-runner-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-10T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 22.6,
+        "peak": 39.8,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.03,
+        "total": 8,
+        "utilization": 25.4,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 81.8,
+        "total": 200,
+        "utilization": 40.9,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ005",
+    "resourceId": "i-aws-prj005-01",
+    "resourceName": "backup-coordinator-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-10T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 10.6,
+        "peak": 24.7,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 1.89,
+        "total": 8,
+        "utilization": 23.6,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 145.1,
+        "total": 200,
+        "utilization": 72.6,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "s3-prj001-assets",
+    "resourceName": "ecommerce-assets-bucket",
+    "resourceType": "S3 Bucket",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-10T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 593.8,
+        "total": 1000,
+        "utilization": 59.4,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "i-aws-prj001-01",
+    "resourceName": "ecommerce-prod-web-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-11T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 46.3,
+        "peak": 58.5,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.58,
+        "total": 16,
+        "utilization": 16.1,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 110.2,
+        "total": 200,
+        "utilization": 55.1,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ002",
+    "resourceId": "i-aws-prj002-01",
+    "resourceName": "dev-build-runner-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-11T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 28.1,
+        "peak": 44.9,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.05,
+        "total": 8,
+        "utilization": 25.6,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 86.4,
+        "total": 200,
+        "utilization": 43.2,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ005",
+    "resourceId": "i-aws-prj005-01",
+    "resourceName": "backup-coordinator-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-11T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 22.7,
+        "peak": 29.1,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 1.48,
+        "total": 8,
+        "utilization": 18.5,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 139.2,
+        "total": 200,
+        "utilization": 69.6,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "s3-prj001-assets",
+    "resourceName": "ecommerce-assets-bucket",
+    "resourceType": "S3 Bucket",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-11T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 615.1,
+        "total": 1000,
+        "utilization": 61.5,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "i-aws-prj001-01",
+    "resourceName": "ecommerce-prod-web-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-12T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 48.5,
+        "peak": 55.9,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.13,
+        "total": 16,
+        "utilization": 13.3,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 114.1,
+        "total": 200,
+        "utilization": 57.1,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ002",
+    "resourceId": "i-aws-prj002-01",
+    "resourceName": "dev-build-runner-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-12T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 28.3,
+        "peak": 34.4,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.48,
+        "total": 8,
+        "utilization": 31.0,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 84.3,
+        "total": 200,
+        "utilization": 42.1,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ005",
+    "resourceId": "i-aws-prj005-01",
+    "resourceName": "backup-coordinator-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-12T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 14.8,
+        "peak": 31.5,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 1.82,
+        "total": 8,
+        "utilization": 22.8,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 138.0,
+        "total": 200,
+        "utilization": 69.0,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "s3-prj001-assets",
+    "resourceName": "ecommerce-assets-bucket",
+    "resourceType": "S3 Bucket",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-12T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 551.9,
+        "total": 1000,
+        "utilization": 55.2,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "i-aws-prj001-01",
+    "resourceName": "ecommerce-prod-web-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-13T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 56.6,
+        "peak": 67.8,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.11,
+        "total": 16,
+        "utilization": 13.2,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 118.8,
+        "total": 200,
+        "utilization": 59.4,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ002",
+    "resourceId": "i-aws-prj002-01",
+    "resourceName": "dev-build-runner-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-13T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 16.3,
+        "peak": 22.3,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.2,
+        "total": 8,
+        "utilization": 27.5,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 87.3,
+        "total": 200,
+        "utilization": 43.6,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ005",
+    "resourceId": "i-aws-prj005-01",
+    "resourceName": "backup-coordinator-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-13T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 18.3,
+        "peak": 33.8,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 1.57,
+        "total": 8,
+        "utilization": 19.6,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 137.4,
+        "total": 200,
+        "utilization": 68.7,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "s3-prj001-assets",
+    "resourceName": "ecommerce-assets-bucket",
+    "resourceType": "S3 Bucket",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-13T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 564.5,
+        "total": 1000,
+        "utilization": 56.4,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "i-aws-prj001-01",
+    "resourceName": "ecommerce-prod-web-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-14T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 48.9,
+        "peak": 59.2,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 3.01,
+        "total": 16,
+        "utilization": 18.8,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 110.6,
+        "total": 200,
+        "utilization": 55.3,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ002",
+    "resourceId": "i-aws-prj002-01",
+    "resourceName": "dev-build-runner-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-14T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 21.9,
+        "peak": 31.8,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.57,
+        "total": 8,
+        "utilization": 32.1,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 90.6,
+        "total": 200,
+        "utilization": 45.3,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ005",
+    "resourceId": "i-aws-prj005-01",
+    "resourceName": "backup-coordinator-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-14T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 25.0,
+        "peak": 33.6,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 1.76,
+        "total": 8,
+        "utilization": 22.0,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 135.6,
+        "total": 200,
+        "utilization": 67.8,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "s3-prj001-assets",
+    "resourceName": "ecommerce-assets-bucket",
+    "resourceType": "S3 Bucket",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-14T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 618.4,
+        "total": 1000,
+        "utilization": 61.8,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "i-aws-prj001-01",
+    "resourceName": "ecommerce-prod-web-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-15T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 49.0,
+        "peak": 54.6,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.55,
+        "total": 16,
+        "utilization": 15.9,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 121.5,
+        "total": 200,
+        "utilization": 60.7,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ002",
+    "resourceId": "i-aws-prj002-01",
+    "resourceName": "dev-build-runner-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-15T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 24.5,
+        "peak": 39.0,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.15,
+        "total": 8,
+        "utilization": 26.9,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 89.3,
+        "total": 200,
+        "utilization": 44.6,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ005",
+    "resourceId": "i-aws-prj005-01",
+    "resourceName": "backup-coordinator-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-15T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 28.0,
+        "peak": 43.2,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.35,
+        "total": 8,
+        "utilization": 29.4,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 141.0,
+        "total": 200,
+        "utilization": 70.5,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "s3-prj001-assets",
+    "resourceName": "ecommerce-assets-bucket",
+    "resourceType": "S3 Bucket",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-15T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 614.9,
+        "total": 1000,
+        "utilization": 61.5,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "i-aws-prj001-01",
+    "resourceName": "ecommerce-prod-web-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-16T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 63.5,
+        "peak": 75.7,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.57,
+        "total": 16,
+        "utilization": 16.1,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 126.0,
+        "total": 200,
+        "utilization": 63.0,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ002",
+    "resourceId": "i-aws-prj002-01",
+    "resourceName": "dev-build-runner-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-16T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 18.3,
+        "peak": 26.8,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.54,
+        "total": 8,
+        "utilization": 31.8,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 79.5,
+        "total": 200,
+        "utilization": 39.8,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ005",
+    "resourceId": "i-aws-prj005-01",
+    "resourceName": "backup-coordinator-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-16T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 20.5,
+        "peak": 28.2,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 1.83,
+        "total": 8,
+        "utilization": 22.9,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 140.1,
+        "total": 200,
+        "utilization": 70.1,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "s3-prj001-assets",
+    "resourceName": "ecommerce-assets-bucket",
+    "resourceType": "S3 Bucket",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-16T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 556.2,
+        "total": 1000,
+        "utilization": 55.6,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "i-aws-prj001-01",
+    "resourceName": "ecommerce-prod-web-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-17T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 64.7,
+        "peak": 81.6,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.51,
+        "total": 16,
+        "utilization": 15.7,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 124.2,
+        "total": 200,
+        "utilization": 62.1,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ002",
+    "resourceId": "i-aws-prj002-01",
+    "resourceName": "dev-build-runner-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-17T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 32.0,
+        "peak": 38.9,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.46,
+        "total": 8,
+        "utilization": 30.8,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 83.4,
+        "total": 200,
+        "utilization": 41.7,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ005",
+    "resourceId": "i-aws-prj005-01",
+    "resourceName": "backup-coordinator-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-17T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 27.7,
+        "peak": 33.4,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.11,
+        "total": 8,
+        "utilization": 26.4,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 141.0,
+        "total": 200,
+        "utilization": 70.5,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "s3-prj001-assets",
+    "resourceName": "ecommerce-assets-bucket",
+    "resourceType": "S3 Bucket",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-17T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 614.3,
+        "total": 1000,
+        "utilization": 61.4,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "i-aws-prj001-01",
+    "resourceName": "ecommerce-prod-web-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-18T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 57.0,
+        "peak": 70.7,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.45,
+        "total": 16,
+        "utilization": 15.3,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 121.0,
+        "total": 200,
+        "utilization": 60.5,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ002",
+    "resourceId": "i-aws-prj002-01",
+    "resourceName": "dev-build-runner-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-18T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 25.4,
+        "peak": 30.6,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.27,
+        "total": 8,
+        "utilization": 28.4,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 92.8,
+        "total": 200,
+        "utilization": 46.4,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ005",
+    "resourceId": "i-aws-prj005-01",
+    "resourceName": "backup-coordinator-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-18T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 16.5,
+        "peak": 30.0,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.28,
+        "total": 8,
+        "utilization": 28.5,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 144.7,
+        "total": 200,
+        "utilization": 72.3,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "s3-prj001-assets",
+    "resourceName": "ecommerce-assets-bucket",
+    "resourceType": "S3 Bucket",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-18T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 530.9,
+        "total": 1000,
+        "utilization": 53.1,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "i-aws-prj001-01",
+    "resourceName": "ecommerce-prod-web-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-19T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 61.1,
+        "peak": 67.4,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.86,
+        "total": 16,
+        "utilization": 17.9,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 125.3,
+        "total": 200,
+        "utilization": 62.6,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ002",
+    "resourceId": "i-aws-prj002-01",
+    "resourceName": "dev-build-runner-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-19T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 17.3,
+        "peak": 34.0,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.16,
+        "total": 8,
+        "utilization": 27.0,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 92.3,
+        "total": 200,
+        "utilization": 46.2,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ005",
+    "resourceId": "i-aws-prj005-01",
+    "resourceName": "backup-coordinator-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-19T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 24.7,
+        "peak": 39.1,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 1.89,
+        "total": 8,
+        "utilization": 23.6,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 147.4,
+        "total": 200,
+        "utilization": 73.7,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "s3-prj001-assets",
+    "resourceName": "ecommerce-assets-bucket",
+    "resourceType": "S3 Bucket",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-19T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 606.9,
+        "total": 1000,
+        "utilization": 60.7,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "i-aws-prj001-01",
+    "resourceName": "ecommerce-prod-web-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-20T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 48.5,
+        "peak": 59.8,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.49,
+        "total": 16,
+        "utilization": 15.6,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 127.9,
+        "total": 200,
+        "utilization": 63.9,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ002",
+    "resourceId": "i-aws-prj002-01",
+    "resourceName": "dev-build-runner-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-20T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 25.9,
+        "peak": 31.9,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.79,
+        "total": 8,
+        "utilization": 34.9,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 89.4,
+        "total": 200,
+        "utilization": 44.7,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ005",
+    "resourceId": "i-aws-prj005-01",
+    "resourceName": "backup-coordinator-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-20T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 17.6,
+        "peak": 26.9,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 1.9,
+        "total": 8,
+        "utilization": 23.8,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 141.6,
+        "total": 200,
+        "utilization": 70.8,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "s3-prj001-assets",
+    "resourceName": "ecommerce-assets-bucket",
+    "resourceType": "S3 Bucket",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-20T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 627.8,
+        "total": 1000,
+        "utilization": 62.8,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "i-aws-prj001-01",
+    "resourceName": "ecommerce-prod-web-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-21T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 49.4,
+        "peak": 55.2,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.64,
+        "total": 16,
+        "utilization": 16.5,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 120.4,
+        "total": 200,
+        "utilization": 60.2,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ002",
+    "resourceId": "i-aws-prj002-01",
+    "resourceName": "dev-build-runner-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-21T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 25.2,
+        "peak": 31.6,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.67,
+        "total": 8,
+        "utilization": 33.4,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 81.7,
+        "total": 200,
+        "utilization": 40.8,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ005",
+    "resourceId": "i-aws-prj005-01",
+    "resourceName": "backup-coordinator-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-21T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 26.7,
+        "peak": 38.1,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.11,
+        "total": 8,
+        "utilization": 26.4,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 143.7,
+        "total": 200,
+        "utilization": 71.8,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "s3-prj001-assets",
+    "resourceName": "ecommerce-assets-bucket",
+    "resourceType": "S3 Bucket",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-21T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 586.4,
+        "total": 1000,
+        "utilization": 58.6,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "i-aws-prj001-01",
+    "resourceName": "ecommerce-prod-web-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-22T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 55.0,
+        "peak": 69.2,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 3.78,
+        "total": 16,
+        "utilization": 23.6,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 120.5,
+        "total": 200,
+        "utilization": 60.2,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ002",
+    "resourceId": "i-aws-prj002-01",
+    "resourceName": "dev-build-runner-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-22T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 22.2,
+        "peak": 35.7,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.75,
+        "total": 8,
+        "utilization": 34.4,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 83.0,
+        "total": 200,
+        "utilization": 41.5,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ005",
+    "resourceId": "i-aws-prj005-01",
+    "resourceName": "backup-coordinator-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-22T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 22.5,
+        "peak": 35.9,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.45,
+        "total": 8,
+        "utilization": 30.6,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 138.8,
+        "total": 200,
+        "utilization": 69.4,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "s3-prj001-assets",
+    "resourceName": "ecommerce-assets-bucket",
+    "resourceType": "S3 Bucket",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-22T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 573.0,
+        "total": 1000,
+        "utilization": 57.3,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "i-aws-prj001-01",
+    "resourceName": "ecommerce-prod-web-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-23T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 53.3,
+        "peak": 64.1,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 3.28,
+        "total": 16,
+        "utilization": 20.5,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 122.9,
+        "total": 200,
+        "utilization": 61.4,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ002",
+    "resourceId": "i-aws-prj002-01",
+    "resourceName": "dev-build-runner-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-23T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 14.7,
+        "peak": 21.2,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.63,
+        "total": 8,
+        "utilization": 32.9,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 95.1,
+        "total": 200,
+        "utilization": 47.5,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ005",
+    "resourceId": "i-aws-prj005-01",
+    "resourceName": "backup-coordinator-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-23T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 11.6,
+        "peak": 18.9,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.76,
+        "total": 8,
+        "utilization": 34.5,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 137.6,
+        "total": 200,
+        "utilization": 68.8,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "s3-prj001-assets",
+    "resourceName": "ecommerce-assets-bucket",
+    "resourceType": "S3 Bucket",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-23T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 594.0,
+        "total": 1000,
+        "utilization": 59.4,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "i-aws-prj001-01",
+    "resourceName": "ecommerce-prod-web-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-24T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 46.9,
+        "peak": 61.0,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 3.39,
+        "total": 16,
+        "utilization": 21.2,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 120.5,
+        "total": 200,
+        "utilization": 60.3,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ002",
+    "resourceId": "i-aws-prj002-01",
+    "resourceName": "dev-build-runner-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-24T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 14.7,
+        "peak": 23.1,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.6,
+        "total": 8,
+        "utilization": 32.5,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 87.6,
+        "total": 200,
+        "utilization": 43.8,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ005",
+    "resourceId": "i-aws-prj005-01",
+    "resourceName": "backup-coordinator-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-24T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 12.6,
+        "peak": 24.2,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.17,
+        "total": 8,
+        "utilization": 27.1,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 145.4,
+        "total": 200,
+        "utilization": 72.7,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "s3-prj001-assets",
+    "resourceName": "ecommerce-assets-bucket",
+    "resourceType": "S3 Bucket",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-24T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 594.5,
+        "total": 1000,
+        "utilization": 59.5,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "i-aws-prj001-01",
+    "resourceName": "ecommerce-prod-web-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-25T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 44.5,
+        "peak": 50.2,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 3.03,
+        "total": 16,
+        "utilization": 18.9,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 122.2,
+        "total": 200,
+        "utilization": 61.1,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ002",
+    "resourceId": "i-aws-prj002-01",
+    "resourceName": "dev-build-runner-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-25T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 18.2,
+        "peak": 34.1,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.93,
+        "total": 8,
+        "utilization": 36.6,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 87.6,
+        "total": 200,
+        "utilization": 43.8,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ005",
+    "resourceId": "i-aws-prj005-01",
+    "resourceName": "backup-coordinator-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-25T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 12.2,
+        "peak": 26.5,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.72,
+        "total": 8,
+        "utilization": 34.0,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 135.6,
+        "total": 200,
+        "utilization": 67.8,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "s3-prj001-assets",
+    "resourceName": "ecommerce-assets-bucket",
+    "resourceType": "S3 Bucket",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-25T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 629.9,
+        "total": 1000,
+        "utilization": 63.0,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "i-aws-prj001-01",
+    "resourceName": "ecommerce-prod-web-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-26T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 47.8,
+        "peak": 55.9,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 4.2,
+        "total": 16,
+        "utilization": 26.2,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 128.0,
+        "total": 200,
+        "utilization": 64.0,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ002",
+    "resourceId": "i-aws-prj002-01",
+    "resourceName": "dev-build-runner-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-26T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 11.0,
+        "peak": 16.8,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.59,
+        "total": 8,
+        "utilization": 32.4,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 84.9,
+        "total": 200,
+        "utilization": 42.5,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ005",
+    "resourceId": "i-aws-prj005-01",
+    "resourceName": "backup-coordinator-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-26T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 6.9,
+        "peak": 21.1,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.8,
+        "total": 8,
+        "utilization": 35.0,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 139.6,
+        "total": 200,
+        "utilization": 69.8,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "s3-prj001-assets",
+    "resourceName": "ecommerce-assets-bucket",
+    "resourceType": "S3 Bucket",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-26T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 571.4,
+        "total": 1000,
+        "utilization": 57.1,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "i-aws-prj001-01",
+    "resourceName": "ecommerce-prod-web-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-27T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 40.8,
+        "peak": 58.0,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 3.5,
+        "total": 16,
+        "utilization": 21.9,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 120.8,
+        "total": 200,
+        "utilization": 60.4,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ002",
+    "resourceId": "i-aws-prj002-01",
+    "resourceName": "dev-build-runner-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-27T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 19.0,
+        "peak": 28.7,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.83,
+        "total": 8,
+        "utilization": 35.4,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 92.9,
+        "total": 200,
+        "utilization": 46.5,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ005",
+    "resourceId": "i-aws-prj005-01",
+    "resourceName": "backup-coordinator-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-27T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 10.7,
+        "peak": 21.4,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.24,
+        "total": 8,
+        "utilization": 28.0,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 150.0,
+        "total": 200,
+        "utilization": 75.0,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "s3-prj001-assets",
+    "resourceName": "ecommerce-assets-bucket",
+    "resourceType": "S3 Bucket",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-27T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 545.9,
+        "total": 1000,
+        "utilization": 54.6,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "i-aws-prj001-01",
+    "resourceName": "ecommerce-prod-web-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-28T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 41.9,
+        "peak": 49.0,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 3.33,
+        "total": 16,
+        "utilization": 20.8,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 131.4,
+        "total": 200,
+        "utilization": 65.7,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ002",
+    "resourceId": "i-aws-prj002-01",
+    "resourceName": "dev-build-runner-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-28T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 5.9,
+        "peak": 13.8,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.87,
+        "total": 8,
+        "utilization": 35.9,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 85.1,
+        "total": 200,
+        "utilization": 42.5,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ005",
+    "resourceId": "i-aws-prj005-01",
+    "resourceName": "backup-coordinator-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-28T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 4.0,
+        "peak": 15.9,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.96,
+        "total": 8,
+        "utilization": 37.0,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 139.2,
+        "total": 200,
+        "utilization": 69.6,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "s3-prj001-assets",
+    "resourceName": "ecommerce-assets-bucket",
+    "resourceType": "S3 Bucket",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-28T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 571.2,
+        "total": 1000,
+        "utilization": 57.1,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "i-aws-prj001-01",
+    "resourceName": "ecommerce-prod-web-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-29T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 38.0,
+        "peak": 48.0,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 3.99,
+        "total": 16,
+        "utilization": 24.9,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 127.0,
+        "total": 200,
+        "utilization": 63.5,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ002",
+    "resourceId": "i-aws-prj002-01",
+    "resourceName": "dev-build-runner-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-29T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 14.0,
+        "peak": 28.0,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 3.0,
+        "total": 8,
+        "utilization": 37.5,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 96.1,
+        "total": 200,
+        "utilization": 48.0,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ005",
+    "resourceId": "i-aws-prj005-01",
+    "resourceName": "backup-coordinator-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-29T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 16.2,
+        "peak": 32.4,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.94,
+        "total": 8,
+        "utilization": 36.8,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 139.7,
+        "total": 200,
+        "utilization": 69.9,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "s3-prj001-assets",
+    "resourceName": "ecommerce-assets-bucket",
+    "resourceType": "S3 Bucket",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-29T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 531.7,
+        "total": 1000,
+        "utilization": 53.2,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "i-aws-prj001-01",
+    "resourceName": "ecommerce-prod-web-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-30T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 36.1,
+        "peak": 49.2,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 4.09,
+        "total": 16,
+        "utilization": 25.6,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 126.4,
+        "total": 200,
+        "utilization": 63.2,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ002",
+    "resourceId": "i-aws-prj002-01",
+    "resourceName": "dev-build-runner-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-30T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 7.5,
+        "peak": 15.2,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.78,
+        "total": 8,
+        "utilization": 34.8,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 92.4,
+        "total": 200,
+        "utilization": 46.2,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ005",
+    "resourceId": "i-aws-prj005-01",
+    "resourceName": "backup-coordinator-01",
+    "resourceType": "EC2",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-30T12:00:00Z",
+    "metrics": {
+      "cpu": {
+        "average": 11.0,
+        "peak": 25.2,
+        "unit": "Percent"
+      },
+      "memory": {
+        "used": 2.81,
+        "total": 8,
+        "utilization": 35.1,
+        "unit": "GB"
+      },
+      "storage": {
+        "used": 140.2,
+        "total": 200,
+        "utilization": 70.1,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  },
+  {
+    "provider": "AWS",
+    "projectId": "PRJ001",
+    "resourceId": "s3-prj001-assets",
+    "resourceName": "ecommerce-assets-bucket",
+    "resourceType": "S3 Bucket",
+    "region": "ap-south-1",
+    "timestamp": "2026-11-30T12:00:00Z",
+    "metrics": {
+      "cpu": null,
+      "memory": null,
+      "storage": {
+        "used": 546.7,
+        "total": 1000,
+        "utilization": 54.7,
+        "unit": "GB"
+      }
+    },
+    "dataSource": "synthetic_sample"
+  }
+]
