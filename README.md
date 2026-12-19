@@ -222,16 +222,15 @@ Create a `screenshots` folder and add actual screenshots of:
 - Budget Monitoring
 - AI Assistant
 
-Example:
+## 📸 Application Screenshots
 
-```md
-![Dashboard]](./Screenshot%20(624).png)
+### Main Dashboard
 
-
+![CloudWise AI Dashboard](./Screenshot%20(624).png)
 
 ### AI Assistant
 
-![CloudWise AI Assistant](./Screenshot%20(632).png)
+![CloudWise AI Assistant](./Screenshot%20(632).png)632).png)
 ```
 
 ---
