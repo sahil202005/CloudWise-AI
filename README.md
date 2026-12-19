@@ -5,15 +5,9 @@ An AI-powered platform for monitoring cloud expenditure, analyzing resource util
 
 ---
 
-## 🚀 Live Demo
+## 🌐 Live Demo
 
-| Platform | Link |
-|---|---|
-| 🌐 Live Website | [CloudWise AI](https://cloud-wise-ai-red.vercel.app/) |
-| 🤖 AI Assistant | [Open AI Assistant](https://cloud-wise-ai-red.vercel.app/ai-assistant) |
-| ⚙️ Backend API | [Render API](https://cloudwise-ai-wvcv.onrender.com/api) |
-| 💚 API Health | [Check API Status](https://cloudwise-ai-wvcv.onrender.com/api/health) |
-| 💻 GitHub | [Source Code](https://github.com/sahil202005/CloudWise-AI) |
+[![CloudWise AI](https://img.shields.io/badge/Live%20Demo-CloudWise%20AI-blue?style=for-the-badge&logo=vercel)](https://cloud-wise-ai-red.vercel.app/)
 
 ---
 
