@@ -262,8 +262,8 @@ AI-generated code was reviewed and tested during development. Replace the placeh
 
 Computer Engineering | AI & GenAI Developer
 
-[GitHub Profile](https://github.com/sahil202005)
-
+- [GitHub](https://github.com/sahil202005)
+- [LinkedIn](https://www.linkedin.com/in/sahil-bidwai-766150326/)
 ---
 
 ⭐ If you like this project, consider giving the repository a star!
