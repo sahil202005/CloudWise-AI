@@ -227,7 +227,7 @@ Example:
 ```md
 ![Dashboard](screenshots/dashboard.png)
 
-![AI Assistant](screenshots/ai-assistant.png)
+![AI Assistant](https://github.com/sahil202005/CloudWise-AI/blob/main/Screenshot%20(632).png)
 ```
 
 ---
