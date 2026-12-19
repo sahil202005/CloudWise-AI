@@ -1,81 +1,91 @@
-# CloudWise AI -- Unified Multi-Cloud Cost & Resource Intelligence Platform
+# ☁️ CloudWise AI
+### Unified Multi-Cloud Cost & Resource Intelligence Platform
 
-CloudWise AI is an AI-powered multi-cloud cost and resource intelligence
-platform designed to help organizations monitor cloud expenditure,
-analyze resource utilization, track budgets, and explore billing through
-an interactive dashboard and conversational AI assistant.
+An AI-powered platform for monitoring cloud expenditure, analyzing resource utilization, tracking budgets, and exploring cloud billing through an interactive dashboard and conversational AI assistant.
 
-## Live Demo
+---
 
--   **Frontend:** https://cloud-wise-ai-red.vercel.app/
--   **AI Assistant:** https://cloud-wise-ai-red.vercel.app/ai-assistant
--   **Backend API:** https://cloudwise-ai-wvcv.onrender.com/api
--   **API Health Check:**
-    https://cloudwise-ai-wvcv.onrender.com/api/health
--   **GitHub:** https://github.com/sahil202005/CloudWise-AI
+## 🚀 Live Demo
 
-## Features
+| Platform | Link |
+|---|---|
+| 🌐 Live Website | [CloudWise AI](https://cloud-wise-ai-red.vercel.app/) |
+| 🤖 AI Assistant | [Open AI Assistant](https://cloud-wise-ai-red.vercel.app/ai-assistant) |
+| ⚙️ Backend API | [Render API](https://cloudwise-ai-wvcv.onrender.com/api) |
+| 💚 API Health | [Check API Status](https://cloudwise-ai-wvcv.onrender.com/api/health) |
+| 💻 GitHub | [Source Code](https://github.com/sahil202005/CloudWise-AI) |
 
--   **Unified cloud cost dashboard:** View consolidated expenditure and
-    compare AWS, Azure, and GCP spending.
--   **Billing analytics:** Explore monthly trends, provider
-    distribution, and project-wise costs.
--   **Resource management:** View resource information across cloud
-    providers.
--   **Budget monitoring:** Review project budgets, allocations, and
-    alert thresholds.
--   **AI assistant:** Ask questions about application data using an
-    OpenRouter-powered conversational interface.
--   **Anomaly management:** Review recorded cost anomaly information,
-    including type, severity, and status.
+---
 
-## Technology Stack
+## ✨ Features
 
-  Category           Technologies
-  ------------------ ---------------------------
-  Frontend           React.js, JavaScript, CSS
-  Build Tool         Vite
-  Backend            Node.js, Express.js
-  Database           MongoDB Atlas, Mongoose
-  AI Integration     OpenRouter API
-  HTTP Client        Axios
-  Data Processing    Node.js, CSV Parser
-  Frontend Hosting   Vercel
-  Backend Hosting    Render
-  Version Control    Git, GitHub
+- **Unified Cloud Dashboard:** Consolidated cloud expenditure across AWS, Azure, and GCP.
+- **Billing Analytics:** Monthly spending trends, provider comparisons, and project-wise costs.
+- **Resource Management:** View and organize cloud resource information.
+- **Budget Monitoring:** Review project budgets, allocations, and alert thresholds.
+- **AI Assistant:** Ask natural-language questions about application data using OpenRouter.
+- **Cost Anomaly Management:** Review recorded anomalies, severity, type, and status.
 
-## System Architecture
+---
 
-``` text
-                 User
+## 🛠️ Technology Stack
+
+| Layer | Technologies |
+|---|---|
+| Frontend | React.js, JavaScript, CSS |
+| Build Tool | Vite |
+| Backend | Node.js, Express.js |
+| Database | MongoDB Atlas, Mongoose |
+| AI Integration | OpenRouter API |
+| HTTP Client | Axios |
+| Data Processing | Node.js, CSV Parser |
+| Deployment | Vercel, Render |
+| Version Control | Git, GitHub |
+
+---
+
+## 🏗️ System Architecture
+
+```text
+                  USER
                    |
                    v
           React.js Frontend
-              (Vercel)
+                Vercel
                    |
                    v
-          Express.js REST API
-              (Render)
-              /         \\
-             v           v
-       MongoDB Atlas  OpenRouter AI
-             \           /
-              v         v
+          Node.js + Express
+              REST API
+                Render
+                   |
+          +--------+--------+
+          |                 |
+          v                 v
+      MongoDB Atlas     OpenRouter
+          |              AI Model
+          |                 |
+          +--------+--------+
+                   |
+                   v
              API Response
                    |
                    v
-          React.js Interface
+          React.js Dashboard
 ```
 
-## Project Structure
+---
 
-``` text
+## 📂 Project Structure
+
+```text
 CloudWise-AI/
+│
 ├── client/
 │   ├── public/
 │   ├── src/
 │   ├── package.json
 │   └── .env.example
+│
 ├── server/
 │   ├── config/
 │   ├── controllers/
@@ -86,197 +96,190 @@ CloudWise-AI/
 │   ├── scripts/
 │   ├── server.js
 │   └── package.json
+│
 ├── datasets/
 ├── .gitignore
 └── README.md
 ```
 
-*This is a high-level structure; individual files may vary in the
-repository.*
+---
 
-## Local Setup
+## ⚙️ Installation & Setup
 
 ### Prerequisites
 
--   Node.js and npm
--   MongoDB connection (for example, MongoDB Atlas)
--   OpenRouter API key
--   Git
+- Node.js and npm
+- MongoDB Atlas account
+- OpenRouter API key
+- Git
 
-### 1. Clone the repository
+### 1. Clone Repository
 
-``` bash
+```bash
 git clone https://github.com/sahil202005/CloudWise-AI.git
 cd CloudWise-AI
 ```
 
-### 2. Set up the backend
+### 2. Backend Setup
 
-``` bash
+```bash
 cd server
 npm install
 ```
 
-Create `server/.env`:
+Create a `.env` file inside the `server` folder:
 
-``` env
+```env
 PORT=5000
 NODE_ENV=development
 MONGODB_URI=your_mongodb_connection_string
 OPENROUTER_API_KEY=your_openrouter_api_key
 ```
 
-Use the exact variable names expected by your backend configuration. Do
-not commit real credentials.
-
 Start the backend:
 
-``` bash
+```bash
 npm run dev
 ```
 
-The local backend is expected at `http://localhost:5000`.
+Backend URL: `http://localhost:5000`
 
-### 3. Set up the frontend
+### 3. Frontend Setup
 
 Open another terminal:
 
-``` bash
+```bash
 cd client
 npm install
 ```
 
-Create `client/.env`:
+Create a `.env` file inside the `client` folder:
 
-``` env
+```env
 VITE_API_URL=http://localhost:5000/api
 ```
 
 Start the frontend:
 
-``` bash
+```bash
 npm run dev
 ```
 
-Open the local URL printed by Vite.
+Open the local URL provided by Vite.
 
-## API Overview
+**Security:** Never upload actual `.env` files or API keys to GitHub.
 
-  Module         Endpoint
-  -------------- -------------------
-  Health Check   `GET /api/health`
-  Projects       `/api/projects`
-  Billing        `/api/billing`
-  Resources      `/api/resources`
-  Budgets        `/api/budgets`
-  Analytics      `/api/analytics`
-  Anomalies      `/api/anomalies`
-  AI Assistant   `/api/ai`
+---
 
-### AI Chat
+## 🔌 API Endpoints
 
-``` http
-POST /api/ai/chat
-Content-Type: application/json
-```
+| Module | Endpoint |
+|---|---|
+| Health Check | `GET /api/health` |
+| Projects | `/api/projects` |
+| Billing | `/api/billing` |
+| Resources | `/api/resources` |
+| Budgets | `/api/budgets` |
+| Analytics | `/api/analytics` |
+| Anomalies | `/api/anomalies` |
+| AI Assistant | `/api/ai` |
 
-Example request:
+### AI Chat API
 
-``` json
+**Endpoint:** `POST /api/ai/chat`
+
+Request:
+
+```json
 {
   "question": "Compare AWS, Azure and GCP based on total expenditure."
 }
 ```
 
-The backend gathers relevant application context from MongoDB and passes
-it to the OpenRouter model to generate an answer.
+The backend retrieves relevant context from MongoDB and sends it to the OpenRouter model to generate an AI response.
 
-## Code0 and AI-Assisted Development
+---
 
-The assessment asks for 3--5 examples of Code0 usage. Complete this
-section with your **actual** activities and verification; do not claim
-tasks you did not perform.
+## 🤖 Code0 – AI-Assisted Development
 
-  -----------------------------------------------------------------------
-  Activity                How Code0 assisted      Independent
-                                                  verification and
-                                                  outcome
-  ----------------------- ----------------------- -----------------------
-  1\. Backend development Add the actual task you Describe the code
-                          used Code0 for.         review or test you
-                                                  performed.
+Code0 was used as an AI-assisted development tool during the project.
 
-  2\. Frontend            Add the actual task you Describe the UI or
-  development             used Code0 for.         functionality you
-                                                  checked.
+Document 3–5 genuine activities, including your independent verification:
 
-  3\. API integration     Add the actual task you Describe the API
-                          used Code0 for.         request/response test.
+| Activity | AI Assistance | Independent Verification |
+|---|---|---|
+| Backend Development | Add actual Code0 task | Add your test or code review |
+| Frontend Development | Add actual Code0 task | Add your UI verification |
+| API Integration | Add actual Code0 task | Add your API testing |
+| Database Integration | Add actual Code0 task | Add your MongoDB verification |
+| Debugging | Add actual Code0 task | Explain the fix and test |
 
-  4\. Database            Add the actual task you Describe how you
-  integration             used Code0 for.         checked MongoDB
-                                                  connectivity or data.
+Replace these placeholders with your actual Code0 activities before assessment submission.
 
-  5\. Debugging and       Add the actual          Describe the fix and
-  testing                 debugging task.         how you confirmed it.
-  -----------------------------------------------------------------------
+---
 
-AI-generated code was reviewed and tested as part of development.
-Replace the placeholders above with accurate details from your own work.
+## 📸 Application Screenshots
 
-## Screenshots
+Create a `screenshots` folder and add actual screenshots of:
 
-Create a `screenshots/` folder and add screenshots of the actual
-application. Suggested screenshots:
+- Main Dashboard
+- Billing Analytics
+- Resource Management
+- Budget Monitoring
+- AI Assistant
 
--   Main dashboard
--   Billing analytics
--   Resource management
--   Budget monitoring
--   AI assistant
+Example:
 
-After adding the images, embed them using Markdown, for example:
-
-``` md
+```md
 ![Dashboard](screenshots/dashboard.png)
+
 ![AI Assistant](screenshots/ai-assistant.png)
 ```
 
-## Testing Checklist
+---
 
--   Backend health endpoint responds successfully.
--   MongoDB connection and data retrieval work.
--   Dashboard data loads.
--   Application navigation works.
--   AI assistant requests and responses work.
--   Invalid input and API errors are handled.
+## 🧪 Testing
 
-## Future Enhancements
+- Backend health endpoint verification.
+- MongoDB connection and data retrieval.
+- REST API request and response testing.
+- Dashboard data loading.
+- Frontend and backend integration.
+- AI Assistant response testing.
+- Error handling and invalid input testing.
 
--   Direct AWS, Azure, and Google Cloud account integrations.
--   Live cloud billing synchronization.
--   Advanced machine-learning-based cost anomaly detection.
--   AI-powered cloud cost optimization recommendations.
--   Automated budget alerts and notifications.
--   Role-based authentication and access control.
--   Infrastructure usage forecasting.
+---
 
-## Current Limitations
+## 🔮 Future Enhancements
 
--   The demonstration uses a prepared dataset rather than live billing
-    synchronization from cloud provider accounts.
--   AI answers depend on the data available in the application database
-    and the availability of the external AI service.
--   Real-time cloud monitoring and automated resource optimization are
-    future enhancements.
+- Direct AWS, Azure, and Google Cloud integrations.
+- Real-time cloud billing synchronization.
+- Machine-learning-based cost anomaly detection.
+- AI-powered cloud cost optimization recommendations.
+- Automated budget alerts and notifications.
+- Role-based authentication.
+- Cloud resource optimization and forecasting.
 
-## Developer
+---
 
-**Sahil Bidwai**\
-Computer Engineering \| AI & GenAI Developer
+## ⚠️ Current Limitations
 
-GitHub: https://github.com/sahil202005
+- The current demonstration uses a prepared dataset rather than live cloud billing synchronization.
+- AI responses depend on available database context and external AI service availability.
+- Real-time cloud monitoring and automated resource optimization are planned enhancements.
 
-------------------------------------------------------------------------
+---
 
-**CloudWise AI -- Making Multi-Cloud Cost Intelligence Smarter.**
+## 👨‍💻 Developer
+
+**Sahil Bidwai**
+
+Computer Engineering | AI & GenAI Developer
+
+[GitHub Profile](https://github.com/sahil202005)
+
+---
+
+⭐ If you like this project, consider giving the repository a star!
+
+**CloudWise AI – Making Multi-Cloud Cost Intelligence Smarter.**
