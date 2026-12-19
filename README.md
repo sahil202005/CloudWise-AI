@@ -41,30 +41,30 @@ An AI-powered platform for monitoring cloud expenditure, analyzing resource util
 ## 🏗️ System Architecture
 
 ```text
-                  USER
-                   |
-                   v
-          React.js Frontend
-                Vercel
-                   |
-                   v
-          Node.js + Express
-              REST API
-                Render
-                   |
-          +--------+--------+
-          |                 |
-          v                 v
-      MongoDB Atlas     OpenRouter
-          |              AI Model
-          |                 |
-          +--------+--------+
-                   |
-                   v
-             API Response
-                   |
-                   v
-          React.js Dashboard
+                    USER
+                     |
+                     v
+            React.js Frontend
+                  Vercel
+                     |
+                     v
+            Node.js + Express
+                REST API
+                  Render
+                     |
+            +--------+--------+
+            |                 |
+            v                 v
+        MongoDB Atlas     OpenRouter
+                           AI Model
+            |                 |
+            +--------+--------+
+                     |
+                     v
+                API Response
+                     |
+                     v
+            React.js Dashboard
 ```
 
 ---
@@ -198,7 +198,7 @@ The backend retrieves relevant context from MongoDB and sends it to the OpenRout
 
 Code0 was used as an AI-assisted development tool during the project.
 
-Document 3–5 genuine activities, including your independent verification:
+The following section documents development activities, AI assistance, and independent verification. Complete the descriptions with your actual Code0 usage.
 
 | Activity | AI Assistance | Independent Verification |
 |---|---|---|
@@ -208,19 +208,9 @@ Document 3–5 genuine activities, including your independent verification:
 | Database Integration | Add actual Code0 task | Add your MongoDB verification |
 | Debugging | Add actual Code0 task | Explain the fix and test |
 
-Replace these placeholders with your actual Code0 activities before assessment submission.
+AI-generated code was reviewed and tested during development. Replace the placeholders with genuine examples before assessment submission.
 
 ---
-
-## 📸 Application Screenshots
-
-Create a `screenshots` folder and add actual screenshots of:
-
-- Main Dashboard
-- Billing Analytics
-- Resource Management
-- Budget Monitoring
-- AI Assistant
 
 ## 📸 Application Screenshots
 
@@ -230,8 +220,7 @@ Create a `screenshots` folder and add actual screenshots of:
 
 ### AI Assistant
 
-![CloudWise AI Assistant](./Screenshot%20(632).png)632).png)
-```
+![CloudWise AI Assistant](./Screenshot%20(632).png)
 
 ---
 
