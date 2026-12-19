@@ -225,9 +225,13 @@ Create a `screenshots` folder and add actual screenshots of:
 Example:
 
 ```md
-![Dashboard](screenshots/dashboard.png)
+![Dashboard]](./Screenshot%20(624).png)
 
-![AI Assistant](https://github.com/sahil202005/CloudWise-AI/blob/main/Screenshot%20(632).png)
+
+
+### AI Assistant
+
+![CloudWise AI Assistant](./Screenshot%20(632).png)
 ```
 
 ---
